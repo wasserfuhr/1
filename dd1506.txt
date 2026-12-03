@@ -1,0 +1,54 @@
+at15063f2d db
+at15063f37 db :1635
+at15063f44 db ah 15063
+at15063f7e db sn 0cc30971ab22b9ec904937930ae940806f461b0c3b009dd3396d6ee962769b2a af2 dd1505.txt
+at15063f82 db sn ebb1ad2a8ebdb99807f45b0ce7296d47cb52ad662df13b2cba7efcbe950a753c b2d dd1504.txt
+at15063f86 db sn dc4d1619abd14a348f46e94756185960d01fa1066ac1d307020ae164bcdb736d 1211 dd1503.txt
+at15063f89 db sn 74944c28303e482b03c846e8cb49caf613e61c35ad61ceac7213b7982f952a54 9f6 dd1502.txt
+at15065927 db Najda
+at15065936 db NajdaIvazovic
+at15065a0b db https://de.wikipedia.org/wiki/Waukesha_Engines
+at15065b2f db https://de.wikipedia.org/wiki/Innio_Jenbacher
+at15065b59 db https://de.wikipedia.org/wiki/Jenbach
+at15065b5e db jen
+at15065b62 db Jen
+at15065b69 db JenBach
+at15065be7 db https://www.tradeoff.ai/speakers/dr-katharina-von-knop
+at15065e4e db tri
+at15065e55 db triagieren
+at15065e67 db cat dd1506.txt
+at15065f5e db https://de.wikipedia.org/wiki/Iblis
+at15065f99 db sb :1854
+at15065f9e db :1854
+at15065fa5 db ah 15065
+at15066a3b db :1939
+at15066a43 db ah 15066
+at15067590 db
+at15067596 db Jen
+at1506759d db JenBach
+at150675ad db JenBachBach
+at150675b3 db JenBachBach?
+at150675c7 db ANTON
+at150675cd db
+at150675d3 db Neu
+at150675db db NeuAb
+at150675df db NeuAn
+at150675e6 db NeuAnFang
+at1506762c db
+at15067631 db an
+at15067638 db ange
+at1506763f db angekommen
+at15067644 db
+at1506764a db Ad
+at1506764f db Adlon
+at1506765a db AdlonLobby
+at1506765f db l AdlonLobby
+at1506d432 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at1506d43b db https://uk.finance.yahoo.com/news/5-wildest-ai-predictions-leopold-211115743.html
+at1506e733 db BrDg
+at1506e7d6 db https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1070.pdf?__blob=publicationFile ... v=2
+at1506ecf2 db https://www.heise.de/news/TLD-Berwerbungen-Privatwirtschaft-greift-nach-Staedtedomains-11499409.html
+at1506f183 db https://www.handelsblatt.com/unternehmen/industrie/emag-tesla-will-deutschen-roboter-spezialisten-uebernehmen/100273250.html
+at1506f20d db [viel zu fr:uher tod]
+at1506f218 db Mortal
+at1506f21c db MortalIs
