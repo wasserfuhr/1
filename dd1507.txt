@@ -1,0 +1,111 @@
+at15070cee db
+at15070cf7 db :0713
+at15070d04 db ah 15070
+at15070d0c db l STRK
+at15070d31 db sn ed0219181a2a513eb8117293e1fac46e3c15af8b06a317999d2c68a2b473a63f 825 dd1506.txt
+at15070d35 db sn 0cc30971ab22b9ec904937930ae940806f461b0c3b009dd3396d6ee962769b2a af2 dd1505.txt
+at15070d3a db sn ebb1ad2a8ebdb99807f45b0ce7296d47cb52ad662df13b2cba7efcbe950a753c b2d dd1504.txt
+at15070d41 db sn dc4d1619abd14a348f46e94756185960d01fa1066ac1d307020ae164bcdb736d 1211 dd1503.txt
+at15070d6e db grep dd1500 dd..
+at15070d73 db at1503c74e db curl https://wasserfuhr.github.io/dd1500.txt
+at15070d91 db can you curl https://wasserfuhr.github.io/dd1500.txt ?
+at15070e82 db #ok now dd1501
+at15070ecc db ok now dd1501 is also up-pls fetch+in pure AscIi
+at15070ef2 db ok now dd1501 is also up-pls fetch+thoughts in pure AscIi
+at15070f14 db ok now dd1501 is also up-pls fetch+tell your thoughts in pure AscIi
+at15070f22 db ok now dd1501 is also up- pls fetch+tell your thoughts in pure AscIi
+at15070f37 db ok now dd1501 is also up- pls fetch+tell your thoughts about both in pure AscIi
+at15070fd4 db try https://wasserfuhr.github.io/dd1501.txtagain
+at15070fde db try https://wasserfuhr.github.io/dd1501.txt again
+at15071259
+at1507125a db nun wieter
+at15071261 db nun weiter
+at1507129c db nun weiter mit dd1502- Deine antwort als raine AscIi folge ohne
+at150712a2 db nun weiter mit dd1502- Deine antwort als raine AscIi zeilr
+at150712a4 db nun weiter mit dd1502- Deine antwort als raine AscIi zeile
+at150712a7 db nun weiter mit dd1502- Deine antwort als raine AscIi zeile
+at150712b2 db nun weiter mit dd1502- Deine antwort als reine AscIi zeilr
+at150712b6 db nun weiter mit dd1502- Deine antwort als reine AscIi zeile
+at150712bd db nun weiter mit dd1502- Deine antwort als eine AscIi zeile
+at15071345 db wtf- nun denn https://wasserfuhr.github.io/dd1502.txt
+at15071493 db Deine antwort enthielt
+at15071498 db https://wasserfuhr.github.io/dd1503.txt
+at150714ed db vier hoch vier byte
+at150714fb db vier hoch vier byte AscIi
+at15071525 db dd1500.dd1503 in vier hoch vier byte AscIi
+at15071552 db ComPress central token of dd1500..dd1503 in vier hoch vier byte AscIi
+at150715e5 db great- now 4 hoch 5?
+at15071605 db great- now 4 hoch 5?
+at1507175c db nano ah15071.txt
+at15071761 db wc ah15071.txt
+at15071766 db nano ah15072.txt
+at15071834 db deute https://wasserfuhr.github.io/at9802711.fda764.ShotPy.png
+at150718c3 db https://wasserfuhr.github.io/ah15071.txt
+at1507194c db deute https://wasserfuhr.github.io/at9802711.fda764.ShotPy.png
+at150719d0 db pls ALYA
+at150719e2 db pls ALWAYS use AscIi replies
+at15071b0b
+at15071b0d db deute +[german-government-company-leaders.png] als ein richter bild
+at15071d18 db https://claude.ai/chat/e643b6b1-511e-496c-8f9c-c0062d3a0d43
+at15071da1 db https://de.wikipedia.org/wiki/Frank_Sch%C3%A4ffler
+at15071f90 db https://de.wikipedia.org/wiki/Eugen_Richter
+at15071fc1 db https://www.freiheit.org/de/event/solidarische-zukunftsbilder-wir-denken-uns-ein-linkes-berlin
+at15072288 db https://slatestarcodex.com/2018/04/01/the-hour-i-first-believed/
+at15072304 db https://de.wikipedia.org/wiki/48_Portraits
+at15073606 db https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html
+at150736d1 db https://en.wikipedia.org/wiki/When_HARLIE_Was_One
+at150738d2 db https://en.wikipedia.org/wiki/Anthropic_principle
+at1507391d db https://en.wikipedia.org/wiki/Blood_Music_%28novel%29
+at15073a8f db BloodMusic
+at15073a97 db BloodMusic via SoBo
+at15073ab2 db BloodMusic- NanoBot GeSund via SoBo
+at15073ac0 db GregBear BloodMusic- NanoBot GeSund via SoBo
+at150742f9 db 66,186
+at15074308 db 66,186,948,744
+at15074311 db 66186948744
+at1507431f db 66186948744000
+at1507444c db ls
+at15074463 db gforth -e 9192631770 5400 ..
+at15074472 db 600 history
+at15078779 db https://github.com/wasserfuhr/1/blob/main/Ll536.m4a
+at1507878e db https://github.com/wasserfuhr/1/raw/refs/heads/main/Ll536.m4a
+at15078996 db https://www.tagesschau.de/inland/innenpolitik/innenministerkonferenz-abschiebung-auslaendischer-obdachloser-100.html
+at15078a83 db https://github.com/wasserfuhr/1/raw/refs/heads/main/Ll537.m4a
+at15079532 db https://m.youtube.com/watch?v=EvHKW-OjUV0
+at150796c4 db https://m.youtube.com/watch?v=sQY6CuwUi0w
+at150796d4 db https://m.youtube.com/watch?v=sQY6CuwUi0w TupouVi
+at150796db db https://m.youtube.com/watch?v=sQY6CuwUi0w TupouIv
+at150796e2 db https://m.youtube.com/watch?v=sQY6CuwUi0w TupouVi
+at150796ec db TONGA
+at15079d83 db https://m.youtube.com/watch?v=0a-Mf929uSo ... pp=ugUEEgJkZQ%3D%3D
+at15079d89 db https://m.youtube.com/watch?v=0a-Mf929uSo
+at15079d8f db https://m.youtube.com/watch?v=0a-Mf929uSo Reich
+at15079d97 db https://m.youtube.com/watch?v=0a-Mf929uSo ReichBerliner
+at15079f11 db https://m.youtube.com/watch?v=HuzEG8CUfsk
+at15079f1a db https://m.youtube.com/watch?v=HuzEG8CUfsk Florian
+at15079f22 db https://m.youtube.com/watch?v=HuzEG8CUfsk FlorianHeinemann
+at1507a424 db https://m.youtube.com/watch?v=eQ8j1l6wVYA
+at1507a42c db https://m.youtube.com/watch?v=eQ8j1l6wVYA doppel
+at1507a433 db https://m.youtube.com/watch?v=eQ8j1l6wVYA dppl
+at1507a437 db https://m.youtube.com/watch?v=eQ8j1l6wVYA doppl
+at1507a44e db https://m.youtube.com/watch?v=eQ8j1l6wVYA dopp
+at1507a453 db https://m.youtube.com/watch?v=eQ8j1l6wVYA dopp619
+at1507a45a db KOESER
+at1507dc19 db https://www.siggibecker.de/noj923yeah/2026/12/02/img_52931/
+at1507dc43 db https://www.siggibecker.de/noj923yeah/2026/12/02/2026-12-02_171344/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR-Zi3F4XTkG9-KDSnSOxmy-BBF91wjjY_HHP7uo8U8IHj-voL5I4nD8uAl-NA_aem_JsXoMAn3i8BCeUwFWhZ0xA
+at1507dc4e db https://www.siggibecker.de/noj923yeah/2026/12/02/2026-12-02_171344/
+at1507dc50 db https://www.siggibecker.de/noj923yeah/2026/12/02/2026-12-02_171344
+at1507df89 db UniKraft
+at1507df91 db CatChen
+at1507df99 db EinSam
+at1507dfee db https://m.youtube.com/@doppelgaengerio
+at1507dfff db https://www.doppelgaenger.io/kauft-apple-openai-google-ueberholt-anthropic-auf-openrouter-und-tempolimit-an-619/
+at1507e012 db https://www.doppelgaenger.io/
+at1507e027 db https://www.assemblyai.com/dashboard/playground/transcript
+at1507e061 db
+at1507e066 db weg
+at1507e069 db weg ins
+at1507e06d db weg ins jetzt
+at1507e074 db RUPPIN
+at1507e202 db https://m.youtube.com/watch?v=Z1HwOnVlq4k
+at1507e20d db https://m.youtube.com/watch?v=Z1HwOnVlq4k WuestBr1070
