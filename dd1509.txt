@@ -1,0 +1,36 @@
+at1509196e db
+at15091975 db :2031
+at1509197e db ah 15091
+at150919b4 db sn 9c2e34d64ac1d96b3ac2ec86aafbb2a570d62c09159a7fdc29335750bddda772 2937 dd1508.txt
+at150919b7 db sn 14bb3417e903c64012d8dea4d0a2e0831ea1247440cae3670839c18f43ae9049 18c2 dd1507.txt
+at150919ba db sn ed0219181a2a513eb8117293e1fac46e3c15af8b06a317999d2c68a2b473a63f 825 dd1506.txt
+at150919bd db sn 0cc30971ab22b9ec904937930ae940806f461b0c3b009dd3396d6ee962769b2a af2 dd1505.txt
+at150919cd db SSUSI
+at150919d4 db SUSI
+at15091fc0 db vic
+at15091fc7 db TROSIEN
+at15091fcf db Schaeffler
+at15091fd9 db BartschSchaeffler
+at15091fe5 db BartschSchaefflerPifTrosien
+at15091fea db BartschSchaefflerTrosien
+at15091ff2 db PifPip
+at15092650 db WasHugged
+at15092659 db RhShock
+at15092683 db Mark
+at1509268a db MarkDrau
+at1509460c db https://www.linkedin.com/in/chukwuka-okoro?trk=conversation-details-page_thread_thread-items-group_participants-profile-card_member-name
+at1509461b db https://www.linkedin.com/in/chukwuka-okoro
+at1509f839 db https://de.wikipedia.org/wiki/Cougar_%28Slang%29
+at1509f8b4 db cat dd1509.txt
+at1509fa67 db https://commons.wikimedia.org/wiki/File:Nigeria_Sprachfamilien.png
+at1509fb1a db Hauss
+at1509fb1d db Hausa
+at1509fb21 db HausaYoruba
+at1509fb31 db HausaYorubaIgbo
+at1509fb36 db HausaYorubaIgboFula
+at1509fbe3 db LangHa
+at1509fc03 db LangHa LangYo
+at1509fcdf db LangHa LangYo LangIg
+at1509fd04 db LangHa LangYo LangIg LangFf
+at1509fd09 db Ming
+at1509fd0d db MingKele
