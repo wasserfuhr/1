@@ -1,0 +1,161 @@
+at1508284f db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at15082852 db cat dd1507.txt
+at15082858 db at15078a83 db https://github.com/wasserfuhr/1/raw/refs/heads/main/Ll537.m4a
+at15082afd db [bayad bargardid keh bayad darest darid keh darest darest darid]
+at15082f7d db [bargard negar beknim baraye imon, baraye imon, baraye bargardam bargaram negare beknid. bargare negare nemi konid? bargar dige bargar nemi kand, bargar bargar nemi kand. barge nemi konid, barge nemi kand, bargar nemi konid.]
+at150830a9 db https://m.youtube.com/watch?v=Z1HwOnVlq4k
+at150830b3 db https://m.youtube.com/watch?v=Z1HwOnVlq4k WuestBr1070
+at150830d6 db https://m.youtube.com/@bundesrat/videos
+at150830e6 db https://m.youtube.com/BundesratDeutschland
+at15083137 db https://www.bundesrat.de/DE/homepage/homepage-node.html
+at1508315c db sn 14bb3417e903c64012d8dea4d0a2e0831ea1247440cae3670839c18f43ae9049 18c2 dd1507.txt
+at15083161 db sn ed0219181a2a513eb8117293e1fac46e3c15af8b06a317999d2c68a2b473a63f 825 dd1506.txt
+at15083164 db sn 0cc30971ab22b9ec904937930ae940806f461b0c3b009dd3396d6ee962769b2a af2 dd1505.txt
+at15083167 db sn ebb1ad2a8ebdb99807f45b0ce7296d47cb52ad662df13b2cba7efcbe950a753c b2d dd1504.txt
+at150832e4 db https://www.bundesrat.de/DE/service/mediathek/mediathek-node.html
+at15083368 db https://www.bundesrat.de/DE/service/livestream/livestream-node.html
+at1508338b db https://www.bundesrat.de/DE/homepage/homepage-node.html
+at1508346a db [ema kapol to ro dige ema kapol to ro ham ruz yani dige ham ruz ruz dige paize hastand ve baro digar digar payz hastand ve doreh paize hastand ve doreh paro digar paise hastand ema famili digar vaseh hastand ve baro]
+at150839a7 db https://udl-digital-talk-mit-katharina-reiche.event.basecamp.digital/?#registration
+at15083ab7 db HRB 298272
+at15083ac6 db https://atira.ai/legal/impressum
+at150847ed db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at150847f3 db https://www.energate-messenger.de/news/259972/naechster-grossauftrag-fuer-tiroler-innio-in-den-usa
+at150889f5 db
+at15088a0e db cat dd1508.txt
+at15088c18 db https://www.emk-kreuzberg.de/
+at15088c26 db emk-kreuzberg
+at15088c31 db 1:.de.emk-kreuzberg
+at15088dab db https://mastodon.social/@Sanktionsfrei@social.tchncs.de/117721334686663637
+at15088db2 db 563
+at15088dc4 db ab EUR563
+at15088dc8 db EUR563
+at15088dd2 db EurAx563
+at15089101 db
+at1508910a db :1049
+at1508911e db ah 15089
+at1508913d db 521 history
+at1508914d db ls
+at15089152 db hisBoneAd14fc.txu
+at1508915a db hisBoneAd1500.txu
+at1508918c db sn 5a5b2a6472b498e03d44db17d674a0c1f748f6a5544fe215806f669d21e1c43d dfee hisNoezAh14dec.txu
+at1508918f db sn 600a8ee1ee16e523dc0067efc4037b7c2e65b0186e16f4e7db0230cf896e4430 9e6 hisGiselaAd1424.txu
+at15089192 db sn d58329caba680eaa5899f11683e4f092d4a167f63888f390030a35745745b192 5dae hisBoneAd1500.txu
+at15089197 db sn f6a50bfa1737f5cc387e1576387b6f2d8ea5d7299d889eb5c25ee3a9fd0a8259 5ece hisBoneAd14fc.txu
+at1508919c db sn 5be07e80e5560b4688b47f9b9a64a802d3da91aa268ad093011730f3430190e2 5de7 hisBoneAd14f8.txu
+at150891a2 db sn 48d35f8f5e2c873ab5e3179e3068ba8a02a2b7d9702396fd6461ccc32aa0e648 5e6a hisBoneAd14f0.txu
+at150891b5 db [bayad bargardid keh bayad darest darid keh darest darest darid]
+at150891e5 db He
+at150891e9 db HeWu
+at150891ef db Hendrik
+at150891f4 db HendrikWuest
+at150895e7 db https://m.youtube.com/@ElizabethLaneShow
+at15089686 db https://m.youtube.com/@ElizabethLaneShow
+at15089a5b db https://m.youtube.com/watch?v=kvWq6yoygEc
+at15089a63 db https://m.youtube.com/watch?v=kvWq6yoygEc Barre
+at15089a69 db https://m.youtube.com/watch?v=kvWq6yoygEc BarreBessig
+at15089a71 db Bessig
+at15089a89 db https://m.youtube.com/watch?v=kvWq6yoygEc BarreBessin
+at15089a8c db Bessin
+at15089a91 db IlkaBessin
+at15089aa6 db https://m.youtube.com/watch?v=YSS0ibugxLg
+at15089aac db https://m.youtube.com/watch?v=YSS0ibugxLg Tucker
+at15089ab0 db https://m.youtube.com/watch?v=YSS0ibugxLg TuckerLane
+at15089ac1 db https://m.youtube.com/@ElizabethLaneShow
+at15089ae2 db https://en.wikipedia.org/wiki/Elizabeth_Lane
+at15089af9 db https://x.com/XiXiDu/with_replies
+at15089b14 db https://unikraft.com/company/about
+at15089b16 db
+at15089b1b db :1132
+at15089b22 db ah 15089
+at15089b27 db l STRK
+at15089b2b db https://unikraft.com/company/about
+at15089b45 db https://unikraft.com/pricing
+at15089b57 db https://unikraft.com/
+at15089b78 db https://www.linkedin.com/company/unikraft-sdk/
+at15089b88 db https://unikraft.org/docs/faq
+at15089b96 db https://unikraft.org/docs/getting-started
+at15089baa db https://mastodon.social/redirect/statuses/117721334686663637
+at15089bd9 db https://mastodon.social/@343max/with_replies
+at15089bf0 db https://www.registration-bdi.eu/de/interessenbekundung-innonation-2027/registration
+at15089c13 db https://bdi.eu/de/veranstaltungen/innonation
+at15089c3c db https://bdi.eu/de/veranstaltungen
+at15089c4b db https://bdi.eu/de
+at15089c62 db https://www.emk-kreuzberg.de/
+at15089c74 db https://www.openstreetmap.org/way/70910938
+at15089c8f db https://www.openstreetmap.org/query?lat=52.491958 ... lon=13.420157#map=19/52.491492/13.420068
+at15089ca6 db https://www.openstreetmap.org/#map=19/52.491764/13.420068
+at15089d02 db https://www.energate-messenger.de/news/259972/naechster-grossauftrag-fuer-tiroler-innio-in-den-usa
+at15089d22 db https://www.google.com/search?q=jenbacher+datacenter ...
+at15089d26 db https://www.google.com/search?q=jenbacher+datacenter
+at15089d53 db https://www.google.com/search?q=jenbacher+euro+pro+mw ...
+at15089d82 db https://www.google.com/search?q=jenbacher+flextra+preis ...
+at15089d9e db https://www.linkedin.com/feed/
+at15089db5 db https://udl-digital-talk-mit-katharina-reiche.event.basecamp.digital/?#registration
+at15089dcd db https://www.basecamp.digital/event/udl-digital-talk-mit-katherina-reiche-deutschlands-ki-zukunft-weltspitze-oder-zuschauer/
+at15089dda db https://www.basecamp.digital/
+at15089dea db https://www.openstreetmap.org/node/2187058416#map=19/52.517881/13.388075
+at15089e1d db https://www.openstreetmap.org/search?query=Basecamp ... zoom=11 minlon=13.105316162109377 minlat=52.4752525720828 maxlon=13.368988037109377 maxlat=52.65972593335806#map=13/-7.32726/109.91322
+at15089e2c db https://www.openstreetmap.org/search?query=Basecamp ...
+at15089e2f db https://www.openstreetmap.org/search?query=Basecamp
+at15089e40 db https://www.openstreetmap.org/#map=11/52.5676/13.2372
+at15089ec5 db Oranke
+at15089ec9 db OrankeSee
+at15089ecd db BALL
+at15089ed3 db So
+at15089ed7 db SoLevel
+at15089eee db sb 131
+at15089ef3 db 131
+at15089f02 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd14ff.txt
+at15089f07
+at1508a10f db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1500.txt
+at1508a116 db https://www.openstreetmap.org/#map=14/52.55351/13.47613
+at1508a11c db https://www.openstreetmap.org/#map=14/52.55351/13.47613 Weissen
+at1508a120 db https://www.openstreetmap.org/#map=14/52.55351/13.47613 WeissenSee
+at1508a125 db https://www.openstreetmap.org/#map=14/52.55351/13.47613 WeissenSee Oranke
+at1508a128 db https://www.openstreetmap.org/#map=14/52.55351/13.47613 WeissenSee OrankeSee
+at1508a157 db https://x.com/f_schaeffler/status/2128164792569401567
+at1508a18b db https://x.com/f_schaeffler
+at1508a6a5 db https://m.youtube.com/watch?v=N0Hjc66wzLM
+at1508a6a9 db https://m.youtube.com/watch?v=N0Hjc66wzLM Smy
+at1508a6b0 db https://m.youtube.com/watch?v=N0Hjc66wzLM SmyBob
+at1508a6fc
+at1508a6fe db https://m.youtube.com/watch?v=1DELxbPk_6Q
+at1508a706 db https://m.youtube.com/watch?v=1DELxbPk_6Q Schaefflet
+at1508a70a db https://m.youtube.com/watch?v=1DELxbPk_6Q Schaeffler
+at1508a712 db https://m.youtube.com/watch?v=1DELxbPk_6Q SchaefflerBrchtken
+at1508a716 db https://m.youtube.com/watch?v=1DELxbPk_6Q SchaefflerBrechtken
+at1508a72b db https://m.youtube.com/channel/UCSCPXiVKuX1mY0QOrXNbJWQ
+at1508a853 db https://m.youtube.com/watch?v=b7RtlC2PNM0
+at1508a85b db https://m.youtube.com/watch?v=b7RtlC2PNM0 Schaeffler
+at1508a861 db https://m.youtube.com/watch?v=b7RtlC2PNM0 SchaefflerSmart
+at1508a868 db https://m.youtube.com/watch?v=b7RtlC2PNM0 SchaefflerSmartContract
+at1508a87c db https://m.youtube.com/channel/UCSCPXiVKuX1mY0QOrXNbJWQ
+at1508a8a2 db https://www.google.com/search?q=frank+sch%C3%A4ffler+fdp ...
+at1508a8a6 db https://www.google.com/search?q=frank+sch%C3%A4ffler+fdp
+at1508a974 db https://www.linkedin.com/in/harrystuckler/
+at1508a9c1 db https://www.ksa.com/
+at1508a9f3 db https://www.linkedin.com/notifications/
+at1508ab07 db https://www.siggibecker.de/noj923yeah/2026/12/03/notiz-%c2%b7-die-wichtigste-wenn-nicht-einzigste-innovation-der-naechsten-ja/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_ls3eDzN3cqjX21VdehY8kw2eH9ErJW3xGDzRBMDUWbUXXVfeW5q_4Dbhjmg_aem_1NTBwul5V6-hlkhwtVQvfQ
+at1508ab2d db https://www.siggibecker.de/noj923yeah/2026/12/03/notiz-%c2%b7-die-wichtigste-wenn-nicht-einzigste-innovation-der-naechsten-ja/
+at1508ab31 db https://www.siggibecker.de/noj923yeah/2026/12/03/notiz-%c2%b7-die-wichtigste-wenn-nicht-einzigste-innovation-der-naechsten-ja
+at1508b3a1 db https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html
+at1508b4bf db https://social.tchncs.de/@egghat@mastodon.social/117720998571624708
+at1508b88f db https://produktdesign.udk-berlin.de/2014/07/lindt-secondhand-hanna-halstenberg/
+at1508b986 db https://www.rbb24.de/panorama/thema/adventskalender/3-dezember-2026-lochkarte.html
+at1508bb2a db https://de.wikipedia.org/wiki/Hermann_Duncker_%28Politiker%29
+at1508bb39 db https://de.wikipedia.org/wiki/Liste_der_Stra%C3%9Fen_und_Pl%C3%A4tze_in_Berlin-Prenzlauer_Berg
+at1508bb8a db https://de.wikipedia.org/wiki/Fritz_Dallmann
+at1508bbf0 db https://de.wikipedia.org/wiki/Urania_%E2%80%93_Gesellschaft_zur_Verbreitung_wissenschaftlicher_Kenntnisse
+at1508bc4a db https://de.wikipedia.org/wiki/Werner_Rothmaler
+at1508bd37 db https://de.wikipedia.org/wiki/Hermann_Duncker
+at1508bd65 db https://de.wikipedia.org/wiki/Duncker
+at1508bda8 db https://www.ardmediathek.de/video/aktuelle-kamera/10-jahre-gesellschaft-zur-verbreitung-wissenschaftlicher-kenntnisse/ard/YnJpZDovL2RyYS5kZS9tZWRpYXRoZWsvcHVibGljYXRpb24vNDEwNDc
+at1508bdc3 db https://www.rbb24.de/panorama/thema/adventskalender/3-dezember-2026-lochkarte.html
+at1508be95 db https://www.rbb24.de/
+at1508ce0f db https://de.wikipedia.org/wiki/Dietmar_Bartsch
+at1508cf28 db grep 49157 dd..
+at1508cf2d db at14c8d46c db +4915751539162
+at1508dc0e db https://en.wikipedia.org/wiki/Amazon_Ergo
+at1508dda6 db mayo statt bratfett?
+at1508df2a db https://manus-ordinans.de/impressum/
