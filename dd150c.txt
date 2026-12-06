@@ -1,0 +1,208 @@
+at150c004a db https://de.wikipedia.org/wiki/Hotel_Erzherzog_Rainer
+at150c02c2 db https://www.dw.com/de/gesch%C3%A4ftsmodell-auschwitz-nazi-enkel-ein-betr%C3%BCger/a-54542144
+at150c02dd db https://de.wikipedia.org/wiki/Eleonore_Hodys
+at150c02fa db [Diebeschronik]
+at150c030a db Diebeschronik
+at150c0314 db DieBeschronik
+at150c032a db https://de.wikipedia.org/wiki/Rudolf_H%C3%B6%C3%9F
+at150c0355 db https://de.wikipedia.org/wiki/The_Zone_of_Interest_%28Film%29
+at150c036a db https://de.wikipedia.org/wiki/Sandra_H%C3%BCller
+at150c042a db https://r-wos.org/hacks/gti
+at150c7061 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at150c7075 db 343
+at150c70a3 db sn 7e88ed5807b15d25f5a9c13f0c26e382ed68b917094df6e6d64cfd7905b25ab0 1a46 dd150b.txt
+at150c70a8 db sn be476da0aab40d28f4d367f64ab4df791898ba2b1b5bb50021f45a6448747c67 742 dd150a.txt
+at150c70af db sn f78c7a4163e512f287b341b7c8617f2a86167457a77ee787c073140e75100c36 5ac dd1509.txt
+at150c70b4 db sn 9c2e34d64ac1d96b3ac2ec86aafbb2a570d62c09159a7fdc29335750bddda772 2937 dd1508.txt
+at150c721a db RANZIG
+at150c7335 db https://whentostream.com/naza-2026/
+at150c7525 db https://arxiv.org/pdf/2611.33320
+at150c7881 db https://m.youtube.com/watch?v=hjJqJLYkwvM
+at150c7889 db heimat
+at150c788d
+at150c7890 db heimat
+at150c7893 db heimatist
+at150c7896 db heimatistda
+at150c789a db heimatistdawo
+at150c789f db heimatistdawoman
+at150c78a3 db heimatistdawomansich
+at150c78a9 db heimatistdawomansichnicht
+at150c78ac db heimatistdawomansichnichter
+at150c78b2 db heimatistdawomansichnichterklaeren
+at150c78b6 db heimatistdawomansichnichterklaerenmuss
+at150c78bc
+at150c78c0 db heimatistdawomansichnichterklaerenmuss
+at150c78c2 db HERDER
+at150c78c9 db KRAH
+at150c78e6 db inszenierung
+at150c797d db https://r-wos.org/hacks/gti
+at150c79a3 db https://social.tchncs.de/@aesthr@wandering.shop/117729213780303545
+at150c79b5 db https://social.tchncs.de/home
+at150c79e0 db https://dschungel-anderswelt.de/
+at150c79ee db https://gaganielsen.com/
+at150c7d43 db :1014
+at150c7d4b db ah 150c7
+at150c7d51 db l STRK
+at150c7d59 db GIO
+at150c7d60 db HdGio
+at150c7d67 db MachtUfer
+at150c7d6d db MachtUfer ZehQein
+at150c7d73 db MachtUfer ZehWein
+at150c7d88 db NgGo
+at150c7d8d db NoNgGo
+at150c7d98 db CcNg
+at150c7dce db 61
+at150c7deb db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1508.txt
+at150c7df5 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1509.txt
+at150c7dff db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150a.txt
+at150c7e28 db https://m.youtube.com/watch?v=nS61geUkspU ... pp=0gcJCagIAYcqIYzv
+at150c7e2d db https://m.youtube.com/watch?v=nS61geUkspU
+at150c7ec3 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150b.txt
+at150c7ec7 db https://m.youtube.com/watch?v=D11LeDeLvD8
+at150c7ece db https://m.youtube.com/watch?v=D11LeDeLvD8 Sven
+at150c7ed3 db https://m.youtube.com/watch?v=D11LeDeLvD8 SvenBeckert
+at150c7ed7 db https://m.youtube.com/watch?v=D11LeDeLvD8 SvenBeckertNaiv
+at150c7f00 db https://www.linkedin.com/in/alexander-friedland-a5792b349/
+at150c7f93 db https://mlq.ai/news/pipeline-feeding-xais-colossus-2-data-center-vented-219-tonnes-of-natural-gas-in-20-minutes/
+at150c7fa4 db https://mlq.ai/news/openai-dot-autonomously-beats-math-table-bound-without-prompt/
+at150c7fc7 db https://aimedis.com/legal-notice
+at150c7fdf db https://aimedis.com/compliance
+at150c7ffc db https://aimedis.com/contact
+at150c802b db MUC
+at150c8078 db
+at150c807c db Ziel
+at150c8081 db ZielBild
+at150c80e5 db
+at150c80ec db RANZIG
+at150c80f2 db RANZIG STR
+at150c80f5 db RANZIG STOR
+at150c80f8 db RANZIG STORKOW
+at150c80fe db RANZIG STORKOW RUPPIN
+at150c8156 db sm 23f1f1cfad1f9d805a716ecbc217a1aa71654ef09f8f01f8c45a6f809f45a480 SnFogAw14b.txt
+at150c8164 db sm 61dc6b3df5310e852696e83cc87ba99eacae4852baf3717eace0f4be6522d021 SnFogAw150.txt
+at150c816c db CatChen
+at150c8447 db https://hauptstadtball.de/
+at150c844d db Bee
+at150c844f db Ber
+at150c8454 db BerBall
+at150c845a db Hs
+at150c845d db HsBall
+at150c8462 db HsBall?
+at150c84d2 db https://vbki-ball.de/
+at150c8883 db https://m.youtube.com/watch?v=ORHjvvO84tg ... pp=ugUEEgJkZQ%3D%3D
+at150c8888 db https://m.youtube.com/watch?v=ORHjvvO84tg
+at150c888e db https://m.youtube.com/watch?v=ORHjvvO84tg Ronz
+at150c8895 db https://m.youtube.com/watch?v=ORHjvvO84tg RonzHabeck
+at150c88ae db https://en.wikipedia.org/wiki/Nvidia_RTX
+at150c88d3 db https://en.wikipedia.org/wiki/GeForce_500_series
+at150c88e8 db https://en.wikipedia.org/wiki/GeForce_RTX_50_series
+at150c88fb db https://de.wikipedia.org/wiki/Nvidia-GeForce-50-Serie
+at150c8911 db https://de.wikipedia.org/wiki/RTX
+at150c8928 db https://www.doppelgaenger.io/
+at150c8938 db https://www.sparkefuels.com/
+at150c8958 db https://ard.social/@tagesschau
+at150c8988 db https://www.linkedin.com/mwlite/messaging/thread/2-Njc5YjUzODEtYTg4OC00N2JkLThiM2UtOWRkMTNjYTg5YTE4XzIwMA==?trk=conversation-list
+at150c898d db https://www.linkedin.com/mwlite/messaging/thread/2-Njc5YjUzODEtYTg4OC00N2JkLThiM2UtOWRkMTNjYTg5YTE4XzIwMA==
+at150c89a0
+at150c89a2 db https://www.linkedin.com/messaging/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BygASMWuIT2Khs9R0JZRVNA%3D%3D
+at150c89bb db https://www.linkedin.com/feed/
+at150c89d8 db https://ard.social/@tagesschau
+at150c89ed db https://en.wikipedia.org/wiki/Fula_language
+at150c8a01 db https://en.wikipedia.org/wiki/Languages_of_Nigeria
+at150c8a14 db https://de.wikipedia.org/wiki/Sprachen_Nigerias
+at150c8a33 db https://www.wikidata.org/wiki/Q1033
+at150c8a42 db 1033-1024
+at150c8a4b db 33-24
+at150c8a50 db 13-4
+at150c8a57 db 10-1
+at150c8a5a db 9
+at150c8a68 db 409
+at150c8abd db qx409 CcNg
+at150c8ae5 db qxb9 CcDe
+at150c8b01 db qxb7 CcDe
+at150c8b1f db CORR at150c8ae5 db qxb7 CcDe
+at150c8b73 db https://de.wikipedia.org/wiki/Nigeria
+at150c8b7e db HERDER
+at150c8ba8 db 531
+at150c8baf db heimatistdawomansichnichterklaerenmuss
+at150c8bb4 chusd
+at150c8bbc db SC
+at150c8bbf db Sc
+at150c8bc2 db Schuss
+at150c8bc8 db SchussLinie
+at150c8bcd db ZehSchussLinie
+at150c8bd5 db ZehWein
+at150c8bdc db Ksr
+at150c8bdf db KsrKi
+at150c8f13 db https://www.bioenergie.de/veranstaltungen/uebersicht#
+at150c8f4b db https://www.bioenergie.de/veranstaltungen/uebersicht#
+at150c8f60 db https://www.bioenergie.de/#
+at150c8f71 db https://www.bioenergie.de/parlamentarischer-abend
+at150c8ff4 db https://www.ziv-zweirad.de/bnm-fachgespraech-2025-programm/
+at150c9ced db
+at150c9cf3 db https://m.youtube.com/watch?v=eFV0vAkevus
+at150c9cfa db https://m.youtube.com/watch?v=eFV0vAkevus Fakt
+at150c9cfe db https://m.youtube.com/watch?v=eFV0vAkevus Fakten
+at150c9d05 db https://m.youtube.com/watch?v=eFV0vAkevus FaktenReich
+at150c9d75 db https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html
+at150c9d7a
+at150c9d7c db https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html Opp
+at150c9d80
+at150c9d81 db https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html OppDe
+at150c9dde db https://www.tagesschau.de/inland/wadephul-reise-china-102.html
+at150c9de3 db https://www.tagesschau.de/inland/wadephul-reise-china-102.html CcCn
+at150c9e70 db https://www.ziv-zweirad.de/bnm-fachgespraech-2025-programm/
+at150c9e87 db https://tina-winklmann.de/termine/parlamentarischer-abend-bike-nature-movement-thema-sport-fur-alle-ermoglichen-herausforderungen-zwischen-jugendforderung-ehrenamt-infrastruktur-2/
+at150c9e99 db https://tina-winklmann.de/aktuelles/termine/
+at150c9f12 db https://www.erzbistumberlin.de/anmeldung/parlamentarischer-abend/?tx_powermail_pi1%5Baction%5D=create ... tx_powermail_pi1%5Bcontroller%5D=Form cHash=c02ec267a2f9d4645df8d4242448db2c#c86515
+at150c9f2c db https://www.erzbistumberlin.de/anmeldung/parlamentarischer-abend/
+at150c9f3f db https://www.parkaue.de/spielplan/a-z/verbinden-statt-spalten-dez-26/
+at150c9f51 db https://calendar.boell.de/de/event/verbinden-statt-spalten-dezember
+at150c9fa8 db https://calendar.boell.de/de/event/was-passiert-sachsen-anhalt-und-warum-geht-uns-das-alle
+at150c9fbb db https://www.boell.de/de/veranstaltungen
+at150c9fca db https://www.boell.de/de
+at150c9fe3 db https://www.fes.de/
+at150cced0 db PeWoMo
+at150cced8 db PeersonalWoMo
+at150ccedd db PeersonalWorldMo
+at150ccee3 db PeersonalWorldModel
+at150ccee7 db PersonalWorldModel
+at150cceee db :1602
+at150ccef5 db ah 150cc
+at150ccefc db l STRK
+at150cd016 db https://de.wikipedia.org/wiki/Br%C3%B6han-Museum
+at150cd027 db https://de.wikipedia.org/wiki/Karl_H._Br%C3%B6han
+at150cd038 db https://de.wikipedia.org/wiki/Br%C3%B6han
+at150cd04a db Andreas
+at150cd04f db AndreasHeuberger
+at150cd546 db https://www.facebook.com/share/v/19taigd5Ad/
+at150cd54c db https://www.facebook.com/share/v/19taigd5Ad/ My
+at150cd552 db https://www.facebook.com/share/v/19taigd5Ad/ MyWay
+at150cd559 db https://www.facebook.com/share/v/19taigd5Ad/ MyWay David
+at150cd55f db https://www.facebook.com/share/v/19taigd5Ad/ MyWay DavidOwen
+at150cd567 db MyWay DavidOwen
+at150cd56c db DavidOwen
+at150cd9e6 db https://de.wikipedia.org/wiki/Ap%C3%A9ry-Konstante
+at150cdb32 db https://en.wikipedia.org/wiki/Projective_linear_group
+at150cdb40 db https://en.wikipedia.org/wiki/Frank_Nelson_Cole
+at150cdb47 db DavidOwen
+at150cdbdd db M67
+at150cdbf7 db 193,707,721 x 761,838,257,287
+at150cdbfc db 193,707,721 x 761,838,257287
+at150cdc00 db 193,707,721 x 761,838257287
+at150cdc03 db 193,707,721 x 761838257287
+at150cdc0a db 193,707721 x 761838257287
+at150cdc10 db 193707721 x 761838257287
+at150cdca5 db https://terrytao.wordpress.com/2026/11/01/mathematics-has-changed-lets-act-like-it/
+at150ce143 db https://baizhi.cloud/
+at150ce45c db https://geohot.github.io/blog/jekyll/update/2026/07/11/ai-2040.html
+at150ce46f db https://geohot.github.io/blog/jekyll/update/2026/11/13/first-strike.html
+at150ceb8f db https://m.youtube.com/watch?v=lNb-eZWFm5o
+at150ceb95 db https://m.youtube.com/watch?v=lNb-eZWFm5o POCHER
+at150cebf2 db https://en.wikipedia.org/wiki/Adolf_Hitler
+at150cec25 db https://en.wikipedia.org/wiki/Amdahl%27s_law
+at150ced2c db https://localroger.com/prime-intellect/index.html
+at150cedbd db https://www.anthropic.com/research/self-replicating-ai
+at150cedcf db gb GeoHot
+at150cedd3 db GeoHot
+at150ceea0 db [A home for poorly researched ideas that I find myself repeating a lot anyway]
