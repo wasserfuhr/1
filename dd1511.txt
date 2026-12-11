@@ -1,0 +1,77 @@
+at15110452 db https://www.lobbycontrol.de/pressemitteilung/wildbergers-digitalministerium-unterstuetzt-gefaehrliche-forderungen-der-ki-lobby-126841/
+at1511046c db https://social.tchncs.de/@acetylcholin@mastodon.gamedev.place/117326755473659957
+at15110471 db https://social.tchncs.de/@acetylcholin@mastodon.gamedev.place/117326755473659957 liked
+at151110c2 db https://de.wikipedia.org/wiki/Wolfgang_Beltracchi
+at1511157f db https://www.facebook.com/share/v/1KDB6HunQG/
+at15111a73 db https://en.wikipedia.org/wiki/Roman_Seleznev
+at15111dc3 db https://www.facebook.com/share/v/1A5eJEMxWx/
+at15111dde db RomanSeleznev
+at15111deb db https://www.facebook.com/share/v/1KDB6HunQG
+at15111df2 db https://www.facebook.com/share/v/1KDB6HunQG RomanSeleznev
+at15111e2a db https://www.facebook.com/share/v/1A5eJEMxWx
+at151123fb db https://www.facebook.com/share/v/1CcnHSn9zD/
+at151123ff db https://www.facebook.com/share/v/1CcnHSn9zD
+at15112405 db https://www.facebook.com/share/v/1CcnHSn9zD Lobster
+at151124b0 db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+at151124b4 db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+at151124b8 db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+at151124bd db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+at1511369d db https://www.facebook.com/share/v/1DnW7uxaMx/
+at1511369f db https://www.facebook.com/share/v/1DnW7uxaMx
+at151136ae db https://www.facebook.com/share/v/1DnW7uxaMx Bade
+at151136b3 db https://www.facebook.com/share/v/1DnW7uxaMx BadeQanne
+at151136b8 db https://www.facebook.com/share/v/1DnW7uxaMx BadeWanne
+at151136bd db https://www.facebook.com/share/v/1DnW7uxaMx BadeQanne
+at15114745 db https://www.facebook.com/share/v/1ERfgdAPVm/
+at15114748 db https://www.facebook.com/share/v/1ERfgdAPVm
+at1511474e db https://www.facebook.com/share/v/1ERfgdAPVm Prep
+at15114753 db https://www.facebook.com/share/v/1ERfgdAPVm PrepMan
+at15114a74 db https://en.wikipedia.org/wiki/Eric_Frein
+at15114b30 db https://en.wikipedia.org/wiki/FBI_Ten_Most_Wanted_Fugitives,_2010s
+at15114b4c db https://en.wikipedia.org/wiki/Tannersville,_Pennsylvania
+at15114b5e db https://en.wikipedia.org/wiki/Tannersville
+at15114dd6 db https://de.wikipedia.org/wiki/Andreas_Eckert
+at1511c991 db
+at1511c99c db :1041
+at1511c9a3 db ah 1511c
+at1511c9aa db l STRK
+at1511cb90 db https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html
+at1511cbb6 db
+at1511cbba db ver
+at1511cbc0 db verschraenkt
+at1511ce1b db https://www.berliner-philharmoniker.de/konzerte/kalender/57074/#performance-3
+at1511ce2d db https://www.berliner-philharmoniker.de/konzerte/kalender/57074/
+at1511ce40 db https://www.berliner-philharmoniker.de/
+at1511ce4f db https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html
+at1511ce62 db https://ard.social/@tagesschau
+at1511ce92 db https://www.facebook.com/reel/1474671127503306/
+at1511ce94 db https://www.facebook.com/reel/1474671127503306
+at1511ce9d db
+at1511cea2 db Voss
+at1511cea6 db VossLoch
+at1511cebd db https://m.facebook.com/profile.php?id=61574921370236
+at1511cec9 db Christoph
+at1511cecf db ChristophBirghan
+at1511ceed db https://m.facebook.com/reel/1069135015256866
+at1511ceff db https://m.facebook.com/
+at1511cfd6 db https://alignment.anthropic.com/2026/pretraining-misalignment/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8XxfuUUWBYi5yBspHLITG4IuKjVuXaJMf5hMAiIMcEeR-sCYRUAC3a1nTCzg_aem_52Dc2TqQcwX7xIzbi8x_Ww
+at1511cfe2 db https://alignment.anthropic.com/2026/pretraining-misalignment/
+at1511cfe7 db https://alignment.anthropic.com/2026/pretraining-misalignment
+at1511cfe9 db
+at1511cfef db Augwn
+at1511cff3 db Augen
+at1511cff7 db AugenArsch
+at1511d00a db https://m.facebook.com/
+at1511d01c db https://m.facebook.com/search/
+at1511d059 db https://github.com/google-research/symmetric-q-stability-lean?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_jTRfK-bdWPkRca_lt7STXHXLPRJVgKoZOIArFkoRBZfdAWYxV-yaTQ0fhqg_aem_FdSYjHmgXKTYW7eqd2hZEA
+at1511d065 db https://github.com/google-research/symmetric-q-stability-lean?
+at1511d067 db https://github.com/google-research/symmetric-q-stability-lean
+at1511d0e7 db https://m.facebook.com/xixidu/
+at1511d0f6 db https://m.facebook.com/search/
+at1511d120 db https://m.facebook.com/smthdc/
+at1511d130 db https://fnordon.de/@mspro/with_replies
+at1511d143 db https://de.wikipedia.org/wiki/Lake_Peigneur
+at1511d15b db https://www.facebook.com/reel/1075618555087828
+at1511e4aa db
+at1511e4b0 db Guido
+at1511e4b5 db GuidoCantz
