@@ -1,0 +1,42 @@
+at1510084c db https://www.firmway.eu/imprint
+at15100875 db https://www.firmway.eu/
+at15100926 db https://www.linkedin.com/in/mo-schramm?trk=blended-typeahead
+at1510092b db https://www.linkedin.com/in/mo-schramm
+at15100930 db Mo
+at15100936 db MoSchramm
+at15100ea5 db ai aware
+at15100eaa db ai aware social
+at15100eae db ai aware social network
+at151014a5 db https://en.wikipedia.org/wiki/Slate_Star_Codex
+at15101821 db chipd
+at15101824 db chips
+at15101827 db chipsUnd
+at1510182c db chipsUndDicks
+at15101853 db chipsUndDicks#16m50
+at15101863 db https://www.doppelgaenger.io/
+at15101878 db :0353
+at1510187f db ah 15101
+at15101885 db l STRK
+at151018b3 db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+at151018b6 db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+at151018b9 db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+at151018bc db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+at151018c8 db chipsUndDicks
+at151019a4 db https://en.wikipedia.org/wiki/Data_lake#Data_lakehouses
+at15101a33 db https://en.wikipedia.org/wiki/Supermicro
+at15101a43 db https://en.wikipedia.org/wiki/Slate_Star_Codex
+at15101a57 db https://en.wikipedia.org/wiki/AI_Futures_Project
+at15101a88 db https://www.merantix.com/
+at15101a97 db https://www.deutschlandradio.de/studio9-der-tag-mit-live-aus-dem-humboldt-forum-100.html
+at15101aae db https://www.linkedin.com/in/mo-schramm?trk=blended-typeahead
+at15101ab4 db https://www.linkedin.com/in/mo-schramm
+at15101abe db https://www.linkedin.com/in/mo-schramm EsFm
+at1510471d db https://de.wikipedia.org/wiki/M%C3%B6bel_Kraft
+at1510486e db https://de.wiktionary.org/wiki/rechtschaffen
+at151048c3 db https://de.wikipedia.org/wiki/Hans_Globke
+at1510c803 db https://de.wikipedia.org/wiki/Anke_Kaysser-Pyzalla
+at1510ca7c db https://m.facebook.com/photo.php?fbid=10153860305279916
+at1510ca86 db https://m.facebook.com/photo.php?fbid=10153860305279916 Brandeb
+at1510ca8b db https://m.facebook.com/photo.php?fbid=10153860305279916 Branden
+at1510ca92 db https://m.facebook.com/photo.php?fbid=10153860305279916 BrandenBurg
+at1510f9fd db https://de.wikipedia.org/wiki/Lake_Peigneur
