@@ -1,0 +1,39 @@
+at150e0a04 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at150e0a31 db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+at150e0a37 db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+at150e0a3b db sn 7e88ed5807b15d25f5a9c13f0c26e382ed68b917094df6e6d64cfd7905b25ab0 1a46 dd150b.txt
+at150e0a40 db sn be476da0aab40d28f4d367f64ab4df791898ba2b1b5bb50021f45a6448747c67 742 dd150a.txt
+at150e1cd5
+at150e1cd7 db TALWAR
+at150e1cee db stuuv
+at150e1d06 db brh1790
+at150e1d0d db LiBl brh1790
+at150e1d10 db rh
+at150e1d1c db ReHschaden
+at150e40d9 db BEGEHREN
+at150e410d db LOCK
+at150e4113 db Lock
+at150e4117 db LockIn
+at150e411c db LockIn?
+at150e4446 db snake
+at150e444c db snakeGame
+at150e4452 db SnakeGame
+at150e4557 db Yv
+at150e455d db YvSc
+at150e4565 db LoAli YvSc
+at150e4573 db Yvonne
+at150e4577 db YvonneDie
+at150e457c db YvonneDieBohne
+at150e4660 db LockIn
+at150e4676 db sn be476da0aab40d28f4d367f64ab4df791898ba2b1b5bb50021f45a6448747c67 742 dd150a.txt
+at150e4682 db MoBer
+at150e468f db l MoBer
+at150e4c93 db BODRUM
+at150e7c0e db
+at150e7c16 db :2233
+at150e7c2a db ah 150e7
+at150e7c3f db l STRK
+at150e807c db https://en.wikipedia.org/wiki/Sweepstake
+at150eb0a9 db https://www.facebook.com/share/v/1YonSTczq2/
+at150eb0b4 db https://www.facebook.com/share/v/1YonSTczq2
+at150eb0bc db https://www.facebook.com/share/v/1YonSTczq2 HIMMLER
