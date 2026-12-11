@@ -1,0 +1,500 @@
+  108  db at14d1e4be db https://de.wikipedia.org/wiki/Sophie_von_der_Tann
+  109  more SnFogAw150.txt
+  110  db sn 9dd94b5d772be63c7b5a7323d87dcae3c54d4b63f9336add00f228373cfa3d6e bc9c GitHubertusAw141.txt
+  111  df
+  112  db df
+  113  db /storage/2627-1373
+  114  ls /storage/2627-1373
+  115  ls /storage/2627-1373|more
+  116  #ls /storage/2627-1373
+  117  sm /storage/2627-1373/9*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  118  db sn 3e82108bb14ce5b4229c096f457aea4f179b4eba0073288c5ff49bd14f2aa241 1000000 /storage/2627-1373/9.0
+  119  db sn d8ddf7b55c4870a4ba29dd2b4afbb38ab4d65859d535848f03beab32c0362a33 1000000 /storage/2627-1373/9.1
+  120  db sn 7a51f7e16a0be7f61f74662a8c568fe6a74ffb737e43a2b3abe94dbdd0039a89 1000000 /storage/2627-1373/9.2
+  121  db sn f616ebd48d5a29ab16e3270e4f562abc88adf7a55ec023c17335e9410d5247d5 1000000 /storage/2627-1373/9.3
+  122  db sn 7e7d052592353289d62cc6de105f7beba2874c1bfaed4728157955a6bfa15960 1000000 /storage/2627-1373/9.4
+  123  db sn 85d0e0cd381d09aff2124d81b80c342d9f91e9858eef8d877f4a3c37277834bb 1000000 /storage/2627-1373/9.5
+  124  db sn 2078bb2b8f06e03d6a62afec454df8c7cb95e9f9eddadabaa6467e43d8ebaeba 190d3e /storage/2627-1373/9.6
+  125  db sn 85d0e0cd381d09aff2124d81b80c342d9f91e9858eef8d877f4a3c37277834bb 1000000 /storage/2627-1373/9.5
+  126  db sn 7e7d052592353289d62cc6de105f7beba2874c1bfaed4728157955a6bfa15960 1000000 /storage/2627-1373/9.4
+  127  db sn f616ebd48d5a29ab16e3270e4f562abc88adf7a55ec023c17335e9410d5247d5 1000000 /storage/2627-1373/9.3
+  128  db sn 7a51f7e16a0be7f61f74662a8c568fe6a74ffb737e43a2b3abe94dbdd0039a89 1000000 /storage/2627-1373/9.2
+  129  db sn d8ddf7b55c4870a4ba29dd2b4afbb38ab4d65859d535848f03beab32c0362a33 1000000 /storage/2627-1373/9.1
+  130  db sn 3e82108bb14ce5b4229c096f457aea4f179b4eba0073288c5ff49bd14f2aa241 1000000 /storage/2627-1373/9.0
+  131  ls
+  132  ls -r
+  133  db SnDbAy14.txt
+  134  sm SnDbAy14.txt
+  135  db sm 3421282f507d141b118180ee9ea82a152717c18d990a3bde53844d217b86bbc8  SnDbAy14.txt
+  136  ls -S /storage/2627-1373
+  137  ls -Slr /storage/2627-1373
+  138  ls -Slr /storage/2627-1373/9*
+  139  rm -iv /storage/2627-1373/9*
+  140  db heimatistdawomansichnichterklaerenmuss
+  141  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  142  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  143  db heimatistdawomansichnichterklaerenmuss
+  144  db :1047
+  145  db ah 150f2
+  146  db l STRK
+  147  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  148  db sn 7e88ed5807b15d25f5a9c13f0c26e382ed68b917094df6e6d64cfd7905b25ab0 1a46 dd150b.txt
+  149  db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+  150  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  151  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  152  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  153  db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+  154  db sn 7e88ed5807b15d25f5a9c13f0c26e382ed68b917094df6e6d64cfd7905b25ab0 1a46 dd150b.txt
+  155  db https://www.deutscheaircraft.com/
+  156  db d0328
+  157  db BDLI
+  158  db https://www.linkedin.com/in/marisa-david-84b5b1183?originalSubdomain=de
+  159  db https://www.linkedin.com/in/marisa-david-84b5b1183
+  160  db
+  161  db Delta
+  162  db DeltaOrbit
+  163  db
+  164  db too
+  165  db toolatr
+  166  db toolate
+  167  db toolateto
+  168  db toolatetoeat
+  169  db TRANS
+  170  df
+  171  db df
+  172  db /dev/fuse              61037984 61018496     19488 100% /storage/2627-1373
+  173  db schlecht
+  174  db schlechtluft
+  175  db schlechtLuft
+  176  db
+  177  db bund
+  178  db bundes
+  179  db bundeswehr
+  180  db bundesWehr
+  181  db bund
+  182  db bundWehr
+  183  db ila
+  184  db ila28
+  185  db
+  186  db gtm
+  187  db
+  188  db use
+  189  db useOf
+  190  db useOfFunds
+  191  db claw
+  192  db time
+  193  db timeLine
+  194  db
+  195  db you
+  196  db youShould
+  197  db youShouldTalk
+  198  db youShouldTalkTo
+  199  db youShouldTalkToPeople
+  200  db
+  201  db proivatier
+  202  db privatier
+  203  db ich privatier
+  204  db ich bin privatier
+  205  grep rehs dd*
+  206  db grep rehs dd..
+  207  db at150552c2 db at13b2884b ab rehschaden 
+  208  db
+  209  db you
+  210  db youShoild
+  211  db youShould
+  212  db youShouldTalk
+  213  db youShouldTalkTo
+  214  db youShouldTalkToPutin
+  215  db REETIG
+  216  db RETTIG
+  217  db RETTICH
+  218  db DANIELS
+  219  db DANIELA
+  220  db MbDaniels
+  221  db MbDaniela
+  222  db Schlacht
+  223  db SchlachtFeld
+  224  db youShouldTalkToPutin
+  225  db YouShouldTalkToPutin
+  226  df
+  227  sort SnFogAw150.txt|more
+  228  db sn 00286f66bdb18cb1a204cf4d8ea8b3cb5f147da282588718068598bb61bcd43d 1de933 AssumeRaWa1.pdf
+  229  history
+  230  db at150552c2 db at13b2884b ab rehschaden
+  231  catad13b2
+  232  db catad13b2
+  233  cat ad13b2
+  234  db cat ad13b2
+  235  cat ad13b2.txt
+  236  db cat ad13b2.txt
+  237  cat ad13b2.txt
+  238  db at13b29364 ab RutKause
+  239  cat ad13b1.txt
+  240  db cat ad13b1.txt
+  241  db at13b184b9 ab ich definiere meinen namen als RaWa
+  242  db
+  243  db unter
+  244  db unterMenschen
+  245  db YouShouldTalkToPutin
+  246  db 
+  247  db Mr
+  248  db MrPif
+  249  db
+  250  db AROOSH
+  251  db
+  252  db Bu
+  253  db Buy
+  254  db Bu
+  255  db BuMin
+  256  db BuMinAd
+  257  db
+  258  db Von
+  259  db VonHahn
+  260  db FrauVonHahn
+  261  db
+  262  db 77
+  263  db 77231
+  264  df
+  265  db df
+  266  db /dev/fuse              61037984 61018496     19488 100% /storage/2627-1373
+  267  db
+  268  db CLAW
+  269  ls
+  270  ls | more
+  271  db
+  272  db Wag
+  273  db WagNis
+  274  db PAUSNER
+  275  db ZEH
+  276  db
+  277  db DYSON
+  278  db
+  279  db Ll
+  280  db Ll549
+  281  history |grep Ll
+  282  db history ..grep Ll
+  283  grep Llhis*
+  284  db grep Llhis..
+  285  grep Ll his*
+  286  db grep Ll his..
+  287  grep Kk his*
+  288  #grep Kk his*
+  289  ls storage/shared/Recordings/Voice\ Recorder/Ll54*
+  290  sm storage/shared/Recordings/Voice\ Recorder/Ll54*
+  291  #/dev/fuse              61037984 61018496     19488 100% /storage/2627-1373
+  292  sm storage/shared/Recordings/Voice\ Recorder/Ll54*
+  293  db 20c8aa888880742d47a25c4c433de90ebde86bccba115a919c8b77feb102293d  storage/shared/Recordings/Voice Recorder/Ll549.m4a
+  294  db 20c8aa888880742d47a25c4c433de90ebde86bccba115a919c8b77feb102293d Ll549.m4a
+  295  db sm 20c8aa888880742d47a25c4c433de90ebde86bccba115a919c8b77feb102293d Ll549.m4a
+  296  db 88888
+  297  db aa88888
+  298  db 2a58
+  299  db /8
+  300  db
+  301  db Cafe
+  302  db CafeCinema
+  303  db l CafeCinema
+  304  db https://github.com/wasserfuhr/1/commits/main/
+  305  db https://github.com/wasserfuhr/1/commit/f23aecc04c3a5402114e580191cd60625e4bc7da
+  306  db FOG
+  307  db
+  308  db Hinton
+  309  db HintonFog
+  310  db https://www.siggibecker.de/noj923yeah/2026/12/08/gespraechsabbruch/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR81kSk9i83-oVP3YHKO4YNeSwVOjz7wr0Get2Vdb70TGi9FdSItuLcktJ_u0Q_aem_YfQzY0Cdtq7UniuU9ZeXRA
+  311  echo "db https://www.siggibecker.de/noj923yeah/2026/12/08/gespraechsabbruch/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR81kSk9i83-oVP3YHKO4YNeSwVOjz7wr0Get2Vdb70TGi9FdSItuLcktJ_u0Q_aem_YfQzY0Cdtq7UniuU9ZeXRA"|wc
+  312  db
+  313  db 0
+  314  db 0 116
+  315  db 0 116-1
+  316  db 0 116-1 telefo
+  317  db 0 116-1 telefon
+  318  db 0 116-1 telefoniert
+  319  db
+  320  db :2002
+  321  db ah 150fa
+  322  db l STRK
+  323  db STORKOW
+  324  db STORKOW RUPPIN
+  325  db STORKOW RUPPIN BEESKOW
+  326  db STORKOW RUPPIN BEESKOW STELITZ
+  327  db STORKOW RUPPIN BEESKOW STRELITZ
+  328  db STORKOW RUPPIN BEESKOW STRELITZ RANZIG
+  329  db
+  330  db Relive
+  331  db ReliveIla
+  332  db https://www.bdli.de/der-verband/team
+  333  db Beate
+  334  db BeateWeiher
+  335  db https://www.bdli.de/vorstand-praesidum
+  336  db PISSET
+  337  db PISSER
+  338  db https://www.bdli.de/der-verband/team
+  339  db https://www.bdli.de/
+  340  db https://luma.com/user/dupgraeme
+  341  db https://www.siggibecker.de/noj923yeah/2022/09/05/wenn-jemand-scheisse-redet/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_o_XfjudOxYYLBhEjVBgSfUu3tckEJVrEjbF0iiMwu5Lgokc0vxAsJFCVttQ_aem_J27_XLwEdSHvrs7AXtNjYw
+  342  db https://www.siggibecker.de/noj923yeah/2022/09/05/wenn-jemand-scheisse-redet/
+  343  db https://www.dnn.de/resizer/v2/VUZFGFVTRZADHMPCHJBRTX6QOI.jpg?auth=ca5ef91e637818dee2b10bcf8385eec7f1a7956b0d231d721033ac83839c139a ...
+  344  db https://www.firmway.eu/imprint
+  345  db https://www.firmway.eu/
+  346  db https://www.linkedin.com/in/mo-schramm?trk=blended-typeahead
+  347  db https://www.linkedin.com/in/mo-schramm
+  348  db Mo
+  349  db MoSchramm
+  350  db ai aware
+  351  db ai aware social
+  352  db ai aware social network
+  353  db https://en.wikipedia.org/wiki/Slate_Star_Codex
+  354  db chipd
+  355  db chips
+  356  db chipsUnd
+  357  db chipsUndDicks
+  358  db chipsUndDicks#16m50
+  359  db https://www.doppelgaenger.io/
+  360  db :0353
+  361  db ah 15101
+  362  db l STRK
+  363  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  364  db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+  365  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  366  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  367  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  368  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  369  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  370  db sn 5be0634ad40f31f853fbbf6efa70a9eed7083b814f434f167862034dc0fb5fb1 27db dd150c.txt
+  371  db chipsUndDicks
+  372  db https://en.wikipedia.org/wiki/Data_lake#Data_lakehouses
+  373  db https://en.wikipedia.org/wiki/Supermicro
+  374  db https://en.wikipedia.org/wiki/Slate_Star_Codex
+  375  db https://en.wikipedia.org/wiki/AI_Futures_Project
+  376  db https://www.merantix.com/
+  377  db https://www.deutschlandradio.de/studio9-der-tag-mit-live-aus-dem-humboldt-forum-100.html
+  378  db https://www.linkedin.com/in/mo-schramm?trk=blended-typeahead
+  379  db https://www.linkedin.com/in/mo-schramm
+  380  db https://www.linkedin.com/in/mo-schramm EsFm
+  381  db https://de.wikipedia.org/wiki/M%C3%B6bel_Kraft
+  382  db https://de.wiktionary.org/wiki/rechtschaffen
+  383  db https://de.wikipedia.org/wiki/Hans_Globke
+  384  db https://de.wikipedia.org/wiki/Anke_Kaysser-Pyzalla
+  385  db https://m.facebook.com/photo.php?fbid=10153860305279916
+  386  db https://m.facebook.com/photo.php?fbid=10153860305279916 Brandeb
+  387  db https://m.facebook.com/photo.php?fbid=10153860305279916 Branden
+  388  db https://m.facebook.com/photo.php?fbid=10153860305279916 BrandenBurg
+  389  db https://de.wikipedia.org/wiki/Lake_Peigneur
+  390  db https://www.lobbycontrol.de/pressemitteilung/wildbergers-digitalministerium-unterstuetzt-gefaehrliche-forderungen-der-ki-lobby-126841/
+  391  db https://social.tchncs.de/@acetylcholin@mastodon.gamedev.place/117326755473659957
+  392  db https://social.tchncs.de/@acetylcholin@mastodon.gamedev.place/117326755473659957 liked
+  393  db https://de.wikipedia.org/wiki/Wolfgang_Beltracchi
+  394  db https://www.facebook.com/share/v/1KDB6HunQG/
+  395  db https://en.wikipedia.org/wiki/Roman_Seleznev
+  396  db https://www.facebook.com/share/v/1A5eJEMxWx/
+  397  db RomanSeleznev
+  398  db https://www.facebook.com/share/v/1KDB6HunQG
+  399  db https://www.facebook.com/share/v/1KDB6HunQG RomanSeleznev
+  400  db https://www.facebook.com/share/v/1A5eJEMxWx
+  401  db https://www.facebook.com/share/v/1CcnHSn9zD/
+  402  db https://www.facebook.com/share/v/1CcnHSn9zD
+  403  db https://www.facebook.com/share/v/1CcnHSn9zD Lobster
+  404  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  405  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  406  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  407  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  408  db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+  409  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  410  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  411  db sn 040b7d30ebe3755f32df9ccbdec4653934e90c38078adc9334920d53a1c31338 103d dd150d.txt
+  412  db https://www.facebook.com/share/v/1DnW7uxaMx/
+  413  db https://www.facebook.com/share/v/1DnW7uxaMx
+  414  db https://www.facebook.com/share/v/1DnW7uxaMx Bade
+  415  db https://www.facebook.com/share/v/1DnW7uxaMx BadeQanne
+  416  db https://www.facebook.com/share/v/1DnW7uxaMx BadeWanne
+  417  db https://www.facebook.com/share/v/1DnW7uxaMx BadeQanne
+  418  db https://www.facebook.com/share/v/1ERfgdAPVm/
+  419  db https://www.facebook.com/share/v/1ERfgdAPVm
+  420  db https://www.facebook.com/share/v/1ERfgdAPVm Prep
+  421  db https://www.facebook.com/share/v/1ERfgdAPVm PrepMan
+  422  db https://en.wikipedia.org/wiki/Eric_Frein
+  423  db https://en.wikipedia.org/wiki/FBI_Ten_Most_Wanted_Fugitives,_2010s
+  424  db https://en.wikipedia.org/wiki/Tannersville,_Pennsylvania
+  425  db https://en.wikipedia.org/wiki/Tannersville
+  426  db https://de.wikipedia.org/wiki/Andreas_Eckert
+  427  db
+  428  db :1041
+  429  db ah 1511c
+  430  db l STRK
+  431  db https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html
+  432  db
+  433  db ver
+  434  db verschraenkt
+  435  db https://www.berliner-philharmoniker.de/konzerte/kalender/57074/#performance-3
+  436  db https://www.berliner-philharmoniker.de/konzerte/kalender/57074/
+  437  db https://www.berliner-philharmoniker.de/
+  438  db https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html
+  439  db https://ard.social/@tagesschau
+  440  db https://www.facebook.com/reel/1474671127503306/
+  441  db https://www.facebook.com/reel/1474671127503306
+  442  db
+  443  db Voss
+  444  db VossLoch
+  445  db https://m.facebook.com/profile.php?id=61574921370236
+  446  db Christoph
+  447  db ChristophBirghan
+  448  db https://m.facebook.com/reel/1069135015256866
+  449  db https://m.facebook.com/
+  450  db https://alignment.anthropic.com/2026/pretraining-misalignment/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8XxfuUUWBYi5yBspHLITG4IuKjVuXaJMf5hMAiIMcEeR-sCYRUAC3a1nTCzg_aem_52Dc2TqQcwX7xIzbi8x_Ww
+  451  db https://alignment.anthropic.com/2026/pretraining-misalignment/
+  452  db https://alignment.anthropic.com/2026/pretraining-misalignment
+  453  db
+  454  db Augwn
+  455  db Augen
+  456  db AugenArsch
+  457  db https://m.facebook.com/
+  458  db https://m.facebook.com/search/
+  459  db https://github.com/google-research/symmetric-q-stability-lean?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_jTRfK-bdWPkRca_lt7STXHXLPRJVgKoZOIArFkoRBZfdAWYxV-yaTQ0fhqg_aem_FdSYjHmgXKTYW7eqd2hZEA
+  460  db https://github.com/google-research/symmetric-q-stability-lean?
+  461  db https://github.com/google-research/symmetric-q-stability-lean
+  462  db https://m.facebook.com/xixidu/
+  463  db https://m.facebook.com/search/
+  464  db https://m.facebook.com/smthdc/
+  465  db https://fnordon.de/@mspro/with_replies
+  466  db https://de.wikipedia.org/wiki/Lake_Peigneur
+  467  db https://www.facebook.com/reel/1075618555087828
+  468  db
+  469  db Guido
+  470  db GuidoCantz
+  471  db https://m.youtube.com/watch?v=eBf4oJEPNWg
+  472  db https://m.youtube.com/watch?v=eBf4oJEPNWg Chalmers
+  473  db https://m.youtube.com/watch?v=eBf4oJEPNWg ChalmersAsi
+  474  db :1436
+  475  db ah 15120
+  476  db l STRK
+  477  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  478  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  479  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  480  db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+  481  db sn 08c6fa4da4ea3d9801a36253f773614936ccdf0284c36a5f62016a907c994f04 122d dd1511.txt
+  482  db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+  483  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  484  db sn 7b3b7dcc93396b0949abc4a8b292941dc09d270cb56971c528d0e21e5162e796 57f dd150e.txt
+  485  db https://images.tagesschau.de/image/9df3a12b-7d3b-4fbb-a016-05958b467519/AAABol9sGoM/AAABnSSvrFg/16x9-big/miltaerfahrzeuge-autobahn-100.webp?width=4096
+  486  db https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html?at_medium=mastodon&at_campaign=tagesschau.de
+  487  db https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html
+  488  #db https://m.youtube.com/watch?v=SSf2AC61_4
+  489  db https://m.youtube.com/watch?v=SSf2AC61_48
+  490  db https://m.youtube.com/watch?v=SSf2AC61_48 Will
+  491  db https://m.youtube.com/watch?v=SSf2AC61_48 WillBender
+  492  db https://de.wikipedia.org/wiki/Alessandra_Meyer-W%C3%B6lden
+  493  db https://de.wikipedia.org/wiki/Oliver_Pocher
+  494  db https://m.youtube.com/watch?v=9iTKhbOFMEM
+  495  db https://m.youtube.com/watch?v=9iTKhbOFMEM Die
+  496  db https://m.youtube.com/watch?v=9iTKhbOFMEM DiePochers
+  497  db https://de.wikipedia.org/wiki/Loitering_Weapon
+  498  db https://de.wikipedia.org/wiki/Stark_Defence
+  499  db https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html
+  500  db KOMET
+  501  db YouShouldTalkToPutin
+  502  history
+  503  93
+  504  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  505  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  506  db 93
+  507  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  508  db YouShouldTalkToPutin
+  509  db ZEH
+  510  dbb7to58
+  511  db dbb7to58
+  512  db b7to58
+  513  a
+  514  db SMTH
+  515  db TAITTINGER
+  516  db https://m.youtube.com/watch?v=Mim2RU7zMqo ... pp=ugUEEgJlbg%3D%3D
+  517  db https://m.youtube.com/watch?v=Mim2RU7zMqo
+  518  db https://m.youtube.com/watch?v=Mim2RU7zMqo Week
+  519  db https://m.youtube.com/watch?v=Mim2RU7zMqo WeekIn
+  520  db https://m.youtube.com/watch?v=Mim2RU7zMqo WeekInAi
+  521  db https://m.youtube.com/@ThisWeekinAIPodcast
+  522  db https://m.youtube.com/watch?v=hpylR8JQfeQ
+  523  db https://m.youtube.com/watch?v=hpylR8JQfeQ Backhaus
+  524  db https://m.youtube.com/watch?v=hpylR8JQfeQ BackhausHajak
+  525  db https://m.youtube.com/watch?v=hpylR8JQfeQ BackhausHajakKock
+  526  db https://bsky.app/profile/steffi-lemke.de/post/3n4cpg2bgws2x
+  527  db https://de.wikipedia.org/wiki/Augustus_Intelligence
+  528  db https://de.wikipedia.org/wiki/August_Hanning
+  529  sb deutsx
+  530  db sb deutsx
+  531  db deutsx
+  532  db deutsv
+  533  db deutsc
+  534  db deutsche
+  535  db deutsche unicorns
+  536  db sv
+  537  db ornHecke
+  538  db VornHecke
+  539  db https://de.wikipedia.org/wiki/Philipp_Amthor
+  540  db https://de.wikipedia.org/wiki/Amthor
+  541  history
+  542  395
+  543  db 395
+  544  305
+  545  db 305
+  546  db https://github.com/wasserfuhr/1/commit/f23aecc04c3a5402114e580191cd60625e4bc7da
+  547  grep dd150 dd*
+  548  db grep dd150 dd..
+  549  db at150c7df5 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1509.txt
+  550  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150c.txt
+  551  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150c.txt
+  552  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150e.txt
+  553  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150d.txt
+  554  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150d.txt
+  555  db ZOMBIE
+  556  db Semper
+  557  db SemperZombie
+  558  db https://de.wikipedia.org/wiki/Erzamt
+  559  db https://de.wikipedia.org/wiki/Mundschenk
+  560  db https://de.wikipedia.org/wiki/K%C3%A4mmerer
+  561  db https://de.wikipedia.org/wiki/Marschall
+  562  db https://de.wikipedia.org/wiki/Truchsess_(Hofamt)
+  563  db https://de.wikipedia.org/wiki/Truchsess_%28Hofamt%29
+  564  db https://de.wikipedia.org/wiki/Erzamt
+  565  db https://de.wikipedia.org/wiki/Kurf%C3%BCrst
+  566  db https://de.wikipedia.org/wiki/Der_Mann_ohne_Eigenschaften
+  567  db https://de.wikipedia.org/wiki/Angelo_Soliman
+  568  db https://de.wikipedia.org/wiki/Franz_II._(HRR)
+  569  db https://de.wikipedia.org/wiki/Franz_II._(HRR%29
+  570  db https://de.wikipedia.org/wiki/Franz_II._%28HRR%29
+  571  db https://de.wikipedia.org/wiki/Elisabeth_von_%C3%96sterreich
+  572  db https://de.wikipedia.org/wiki/Franz_Joseph_I.
+  573  db https://de.wikipedia.org/wiki/Kaisertum_%C3%96sterreich
+  574  db https://de.wikipedia.org/wiki/Franz_II._%28HRR%29
+  575  db https://de.wikipedia.org/wiki/Heiliges_R%C3%B6misches_Reich
+  576  db https://en.wikipedia.org/wiki/Nscale
+  577  db
+  578  db :1044
+  579  db ah 15131
+  580  db l STRK
+  581  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  582  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  583  db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+  584  db sn 08c6fa4da4ea3d9801a36253f773614936ccdf0284c36a5f62016a907c994f04 122d dd1511.txt
+  585  db sn 670ea55b629dfcb55cfa68465733c1bcd62454037ca4d2b183dcbf5864e141be 11ab dd1512.txt
+  586  db sn 08c6fa4da4ea3d9801a36253f773614936ccdf0284c36a5f62016a907c994f04 122d dd1511.txt
+  587  db sn 800a78d8cf7d2a07f54eb714cb1c25e2b8c9f684493f929fc262abdd72d87242 8c1 dd1510.txt
+  588  db sn aa7c7052d7b6f349843e04948f7a676884ace60ecf94d24b07233d8a78c29562 176f dd150f.txt
+  589  db  odAl
+  590  db CodAl
+  591  db https://de.wikipedia.org/wiki/Julien_Backhaus
+  592  history
+  593  db SemperZombie
+  594  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150e.txt
+  595  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd150e.txt
+  596  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1511.txt
+  597  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1511.txt
+  598  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+  599  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+  600  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+  601  db Erz
+  602  db ErzAmt
+  603  ls
+  604  db hisBoneAd1500.txu
+  605  db hisBoneAd1508.txu
+  606  sm hisBoneAd1508.txu
+  607  history>>hisBoneAd1508.txu
