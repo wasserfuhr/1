@@ -1,0 +1,186 @@
+at15150e00 db
+at15150e06 db pimpel
+at15150e0a db pimpelMuse
+at15150e16 db schaerfste frucht? pimpelMuse
+at15150e26 db schaerfste frucht? PimpelMuse
+at15150e2f db DEMUT
+at15151e27 db :2318
+at15151e33 db ah 15151
+at151524fd db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+at15152500 db sn 01d6742528a0105eccab3360448f364c1c15964fb391be49b104cb1b96eecf06 1665 dd1513.txt
+at15152503 db sn 670ea55b629dfcb55cfa68465733c1bcd62454037ca4d2b183dcbf5864e141be 11ab dd1512.txt
+at15152509 db sn 08c6fa4da4ea3d9801a36253f773614936ccdf0284c36a5f62016a907c994f04 122d dd1511.txt
+at15152528 db dv 400
+at1515252d db 400
+at15152567 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1510.txu
+at1515256d db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1510.txt
+at1515257c db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1511.txt
+at15152588
+at1515258a db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+at15152625 db
+at15152635 db
+at15154140 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+at15154178 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd15133.txt
+at15154184 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1513.txt
+at15154190 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1514.txt
+at15154ba0 db
+at1515c2eb db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at1515c2f1 db 276
+at1515c309 db cat dd1515.txt
+at1515c39a db KLEBER
+at1515c3a0 db Claus
+at1515c3a5 db ClausKleber
+at1515c4f2 db PETENK
+at1515c4ff db PETENK BORCHERT
+at1515c507 db PETENK BORCHERT MUHRZUG
+at1515c548 db wobei das erste e noch mit einem schicken akzent
+at1515c554 db wobei das erste e noch mit einem schicken akzent- accent grave-
+at1515c55c db wobei das erste e noch mit einem schicken akzent- accent grave- verziert wird
+at1515c573 db das nasalo
+at1515c577 db das nasale ou
+at1515c589 db PETENK
+at1515c590 db PETENK steht also
+at1515c59c db PETENK steht also fuer die erinnere
+at1515c59f db PETENK steht also fuer die erinnerung
+at1515c5b8 db PETENK steht also fuer die erinnerung an einen schoenen spaetsommersonntag
+at1515c5e1 db bei denen ich die deutschen petenque meisterschaften
+at1515c5ea db bei denen ich die deutschen petenque meisterschaften bee
+at1515c5f2 db bei denen ich die deutschen petenque meisterschaften beiwohnte
+at1515c5fd db PETENK steht also fuer die erinnerung an einen schoenen spaetsommersonntag
+at1515c61c db bei denen ich die deutschen petenque meisterschaften beiwohnte
+at1515c629 db bei denen ich den deutschen petenque meisterschaften beiwohnte
+at1515c63c db der grund
+at1515c64d db der grund fuer mein entdecken
+at1515c671 db der grund fuer mein entdecken der existenz der deutschen petenque meisterschaften
+at1515c67a db war ein geo
+at1515c67f db war ein gepl
+at1515c68e db war ein geplanter besuch bei BORCHERT
+at1515c6b7 db das ist vulgo
+at1515c6c9 db das ist vulgo ein ganz gewoehnlicher deutscher
+at1515c6d1 db das ist vulgo ein ganz gewoehnlicher deutscher baustoffhaendler
+at1515c6ed db der aber aus der masse aller deutscher baustoffhaendler
+at1515c6fb db der aber aus der masse aller deutscher baustoffhaendler besonders heraussticht
+at1515c701 db der aber aus der masse aller deutscher baustoffhaendler besonders heraussticht da er
+at1515c70b db bei der gedatec
+at1515c72e db bei der gedatec- vulgo einer messe fuer gbaeude und dach technik
+at1515c74b db die laengste und heisseste standparty
+at1515c763 db der eien
+at1515c766 db der einen
+at1515c785 db der einen RaWa in ein durchaus ausschweifiges plaudern
+at1515c798 db der einen RaWa in ein durchaus ausschweifiges plaudern ueber den stand der branche
+at1515c7a2 db verwickeln konnte
+at1515c7aa db wobei das erste e noch mit einem schicken akzent- accent grave- verziert wird
+at1515c7b6 db 552 history
+at1515c7c6 db ls
+at1515c7ca db hisBoneAd1508.txu
+at1515c7d0 db hisBoneAd1510.txu
+at1515c81e db
+at1515c821 db
+at1515c823 db
+at1515c82b db PETENK BORCHERT MUHRZUG
+at1515c843 db ClausKleber
+at1515c864 db wobei das erste e noch mit einem schicken akzent- accent grave- verziert wird
+at1515c88a db das nasale ou
+at1515c8bd db und das zweite e wie das nasale ou
+at1515c8c8 db und das zweite e wie das nasale ou in SCHTONK
+at1515c8f9 db
+at1515c902 db komposition
+at1515c90a db komposition der leitmotive
+at1515c990 db
+at1515c99c db ich schreibe eiene
+at1515c99f db ich schreibe eien
+at1515c9a3 db ich schreibe einen
+at1515c9ab db ich schreibe einen kleinen
+at1515c9b5 db ich schreibe einen kleinen zukunfts
+at1515c9bb db ich schreibe einen kleinen zukunftsbericht
+at1515cb55 db nun ist HUBERTUS
+at1515cb5e db nun ist HUBERTUS also raus
+at1515cbc5 db ne ganz gewoehnliche mdb
+at1515cbdb db so wie man sie hier ueber
+at1515cbe8 db so wie man sie hier ueberall immer mal wieder trifft
+at1515cbf0 db PAULA
+at1515cc09 db und dann teils
+at1515cc0b db und dann teilt
+at1515cc19 db und dann teilt man fortan den gemeinsamen weg
+at1515cc2d db und dann teilt man fortan teile vom gemeinsamen weg
+at1515cc40 db und dann teilt man fortan teile vom gemeinsamen weg des schicksals
+at1515cc4e db und dann teilt man fortan teile vom gemeinsamen weg des grossen schicksals
+at1515cc54 db und dann teilt man fortan teile vom gemeinsamen weg des grossen singularschicksals
+at1515cc5b db GRINDER
+at1515cc65 db BRAINGRINDER
+at1515cc75 db bis alles vom BRAINGRINDER
+at1515cc80 db bis alles vom BRAINGRINDER verschluckt wird
+at1515cc87 db KORBINIAN
+at1515cc97 db CLEMENS
+at1515cc9f db CLEMENS SAMANTHA
+at1515ccac db CLEMENS SAMANTHA und gar LachSiggi
+at1515ccc4 db dumme
+at1515ccc8 db dummeKuh
+at1515ccd6 db ab ab AlGai
+at1515ccdb db AlGai
+at1515cce5 db WasSeenBy AlGai
+at1515cced db WasSeenBy AlGai vorgestern
+at1515ccfa db WasSeenBy AlGai vorgestern aufm weg zur CodeMas
+at1515cd1f db WasSeenBy AlGai vorgestern am HmSq gleis u7 aufm weg zur CodeMas
+at1515cd47 db pass auf CLAUDE
+at1515cd5c db pass auf CLAUDE das hier wird ein zukunftsbereicht
+at1515cd61 db pass auf CLAUDE das hier wird ein zukunftsbericht
+at1515cd75 db pass auf CLAUDE das hier wird ein zukunftsbericht den Du und Deine kumpels
+at1515cd7e db pass auf CLAUDE das hier wird ein zukunftsbericht den Du und Deine kumpels kikumpels
+at1515cd83 db ki
+at1515cd89 db kiKumpels
+at1515cd8e db KiKumpels
+at1515cd97 db bericht
+at1515cd9b db bericht fuer
+at1515cd9f db bericht fuer eine
+at1515cda4 db bericht fuer eine Singular
+at1515cdab db bericht fuer eine SingularAkademie
+at1515cdb9 db KiKumpels
+at1515cdbc db bericht fuer eine SingularAkademie
+at1515cdd0
+at1515cdd2 db mitdenken
+at1515cde9 db ACHT
+at1515cdf3 db von /9
+at1515cdf9 db von /9 zu /8
+at1515ce0b db /2?
+at1515ce0e db /2 ?
+at1515ce7d db LachZeh
+at1515ce93 db LachZeh minus YogaBecker
+at1515da76 db https://www.openstreetmap.org/#map=7/52.546/13.546
+at1515db87 db https://arxiv.org/abs/1704.06960
+at1515eadb db [am liebsten ohne vorgeschriebene Marschroute, ganz nach Lust und Laune]
+at1515eba3 db https://www.bahn.de/info/lieferkettensorgfaltspflichtengesetz
+at1515ee06 db https://de.wikipedia.org/wiki/Scaffold
+at1515eeac db https://claude.ai/upgrade?feature=code ... returnTo=%2Fcode
+at1515eeb2 db :1408
+at1515eebc db ah 1515e
+at1515eec1 db l STRK
+at1515eec5 db
+at1515eec6 db
+at1515eec8 db
+at1515eed3 db kleine reflexion
+at1515eee7 db https://claude.ai/new
+at1515eeff db BARONI
+at1515ef0e db https://fnordon.de/@mspro/with_replies
+at1515ef25 db https://verkehrslage.db.info/de/detail/4c1e9905-aada-4aae-8643-ff656ee90a60
+at1515ef6b db https://www.bahn.de/buchung/fahrplan/suche#sts=true ... so=Berlin%20Landsberger%20Allee zo=Neuruppin%20Rheinsberger%20Tor ...
+at1515ef7e db https://www.bahn.de/
+at1515f017 db https://de.wikipedia.org/wiki/Gadow_%28Adelsgeschlecht%29
+at1515f01f db GadowZeh
+at1515f027 db trump und musk
+at1515f031 db prahlte
+at1515f038 db prahlte fast
+at1515f04b db prahlte fast- wollte mir aber imponieren
+at1515f051 db prahlte fast- wollte mir aber imponieren zumindest
+at1515f0c5 db [am liebsten ohne vorgeschriebene Marschroute, ganz nach Lust und Laune]
+at1515f0d2 db [am liebsten ohne vorgeschriebene Marschroute]
+at1515f0da db [ohne vorgeschriebene Marschroute]
+at1515f44c db BEGUETERT
+at1515f806 db [Berlin, im November 1861]
+at1515f813 db [Berlin, im Dezember nx7e]
+at1515fb6e db https://de.wikipedia.org/wiki/Spezial:Suche?search=Vetturine+ ... fulltext=Artikel+suchen fulltext=Search ns0=1
+at1515fc6c db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+Volksausgabe#google_vignette
+at1515fc74 db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+Volksausgabe
+at1515fc89 db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+zweiten+Auflage
+at1515fcae db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+ersten+Auflage
+at1515fdef db https://www.kayed-soehne.de/impressum/
