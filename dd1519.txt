@@ -1,0 +1,122 @@
+at151900d6 db
+at151900dd db https://m.youtube.com/watch?v=mCunQH3dTMk
+at151900e8 db https://m.youtube.com/watch?v=mCunQH3dTMk Token
+at151900f1 db https://m.youtube.com/watch?v=mCunQH3dTMk TokenSchrader
+at151900fa db :2203
+at1519010a db ah 15190
+at15190114 db l STRK
+at1519013c db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+at15190140 db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+at15190144 db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+at15190148 db sn aa49129868c5471dd26ca781c28b0d2ba79fc44cdb854976f7ce337a02af65e1 23fc dd1515.txt
+at1519086e db https://m.youtube.com/watch?v=WIIy_tB0ti4
+at15190874 db https://m.youtube.com/watch?v=WIIy_tB0ti4 hera
+at15190879 db https://m.youtube.com/watch?v=WIIy_tB0ti4 Hera
+at15190887 db https://m.youtube.com/watch?v=WIIy_tB0ti4 HeraLind
+at15190a91 db https://m.youtube.com/watch?v=zPQ_tOXu-bw
+at15190a96 db https://m.youtube.com/watch?v=zPQ_tOXu-bw Mon
+at15190a99 db https://m.youtube.com/watch?v=zPQ_tOXu-bw Moon
+at15190a9d db https://m.youtube.com/watch?v=zPQ_tOXu-bw MoonShot
+at15190aa0 db https://m.youtube.com/watch?v=zPQ_tOXu-bw MoonShot322
+at15191611 db https://m.youtube.com/watch?v=jk7gxcgtAAc
+at15191617 db https://m.youtube.com/watch?v=jk7gxcgtAAc Maren
+at1519161d db https://m.youtube.com/watch?v=jk7gxcgtAAc MarenBackhaus
+at151917a8 db https://m.youtube.com/@MarenCourage
+at15191f10 db https://m.youtube.com/@michaelstoermer/videos
+at151930fb db https://m.youtube.com/watch?v=Yq_De4275dY
+at1519310b db https://m.youtube.com/watch?v=Yq_De4275dY Widgerson
+at15193111 db https://m.youtube.com/watch?v=Yq_De4275dY WidgersonTuring
+at15197723 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at1519772a db Mensch
+at15197730 db MenschHeit
+at15197760 db cat dd1518.txt
+at15197779 db cat dd1517.txt
+at1519777f db at151721a6 db BumsAnke
+at15197797 db cat dd1519.txt
+at151977c3 db grep MenschHeit dd..
+at151977c9 db at14791de0 db AbSchiedVonDerMenschHeit
+at15197812 db cat dd1479.txt
+at15197819 db at14792381 db hey ich freu mich sehr auf ein wiedersehn- wieder elf in wittenau unten? welcher tag?
+at15197832 db at14791de0 db AbSchiedVonDerMenschHeit
+at1519785e db https://m.youtube.com/watch?v=9X1UWPq0pKU ... t=1814s ... pp=ugUEEgJkZQ%3D%3D
+at15197870 db https://m.youtube.com/watch?v=9X1UWPq0pKU#t=1814s
+at15197878 db https://m.youtube.com/watch?v=9X1UWPq0pKU
+at15197884 db https://m.youtube.com/watch?v=9X1UWPq0pKU PipDenkt
+at15197895 db PipDenkt
+at1519789a db at14791de0 db AbSchiedVonDerMenschHeit
+at151978ab db PipDenkt AbSchiedVonDerMenschHeit
+at15197913 db Tim
+at15197917 db TimWu
+at15198508 db https://apokalypse-und-filterkaffee.podigee.io/#latest-episode
+at15198d8f db https://studio-bummens.de/produktionen/spotify-podcast/apokalypse-filterkaffee/
+at1519a620 db
+at1519a629 db grepTip
+at1519a633 db grep Tip AdXxx.txt
+at1519a69a db grep kTip AdXxx.txt
+at1519ba4f db DIHK-Gast
+at1519bff7 db bit
+at1519bffa db bitfix
+at1519bffe db bitFix
+at1519c005 db bitFixNow
+at1519c00c db BitFixNow
+at1519c011 db BitFixNow?
+at1519c017 db bitFixNow?
+at1519c02c db cat dd1519.txt
+at1519c278 db https://celis.institute/
+at1519dde2 db LABER
+at1519ddf1 db ab KARRIERE
+at1519ddf6 db KARRIERE
+at1519de08 db Heidi
+at1519de0d db HeidiHipp
+at1519de2b db https://de.wikipedia.org/wiki/Haus_der_Deutschen_Wirtschaft
+at1519de47 db https://www.wikidata.org/wiki/Special:EntityPage/Q1590742
+at1519de4b db Q1590742
+at1519de5d db primtf %x 1590742
+at1519de68 db printf %x 1590742
+at1519de75 db 1845d6~
+at1519de83 db 1845d6 HauDeWi
+at1519de88 db qx1845d6 HauDeWi
+at1519de8e db l HauDeWi
+at1519dea2 db https://de.wikipedia.org/wiki/Deutsche_Industrie-_und_Handelskammer
+at1519dfb4 db DkTalk
+at1519e0e2 db https://www.abgeordnetenwatch.de/recherchen/interessenkonflikte/der-ki-staatssekretaer-und-sein-privates-ki-investment
+at1519e161 db aiConomix
+at1519e420 db AnKno
+at1519e4e5 db https://chatgpt.com/share/6b225103-31c0-83eb-bdb6-4cb510b0c1a5
+at1519e4fa db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8BLkAVb7lKaZp3uQc7faytYCYt5Z84xJUQl_iWtWPkw1qL90zAH-OPXyd1Hg_aem_OcQXYCFgj3TniVmvdR83Pg
+at1519e505 db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/
+at1519e508 db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings
+at1519ef65 db https://single-market-economy.ec.europa.eu/publications/industrial-accelerator-act_en
+at1519f1c6 db https://www.linkedin.com/in/annette-knobloch-20210ab7/
+at1519f2d9 db
+at1519f2e5 db :1515
+at1519f2f1 db ah 1519f
+at1519f44f db https://www.linkedin.com/in/mareike-dillmann-395787ba?originalSubdomain=de
+at1519f453 db https://www.linkedin.com/in/mareike-dillmann-395787ba
+at1519f476 db https://de.wikipedia.org/wiki/Etex_Group
+at1519f500 db Cedrik
+at1519f503 db Cedric
+at1519f507 db CedricVon
+at1519f50b db CedricVonDer
+at1519f50e db CedricVonDerHee
+at1519f511 db CedricVonDerHel
+at1519f516 db CedricVonDerHellen
+at1519f51b db ZIEL
+at1519f52a db AGENDA
+at1519f556 db Rolanf
+at1519f558 db Roland
+at1519f560
+at1519f563 db RolandStein
+at1519f5f0 db https://de.wikipedia.org/wiki/Hightech_Agenda
+at1519f648 db
+at1519f64b db la
+at1519f650 db Bla
+at1519f654 db BlaBla
+at1519f8db db https://de.wikipedia.org/wiki/Vacuumschmelze
+at1519fa73 db https://de.wikipedia.org/wiki/Mercator_Institute_for_China_Studies
+at1519ff0b db grep Shtu dd..
+at1519ff32 db https://en.wikipedia.org/wiki/Drinfeld_module
+at1519ff38 db https://en.wikipedia.org/wiki/Drinfeld_module SHTI
+at1519ff3a db https://en.wikipedia.org/wiki/Drinfeld_module SHTU
+at1519ff3e db https://en.wikipedia.org/wiki/Drinfeld_module SHTUKA
+at1519ff61 db https://en.wikipedia.org/wiki/Vladimir_Drinfeld
