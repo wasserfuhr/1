@@ -1,0 +1,85 @@
+at15186958 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at15186960 db https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127?sara_ref=re-so-facebook-rss#ref=rss
+at15186967 db https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127
+at1518696e db DRA
+at15186979 db DeRiAk
+at15186980 db :1117
+at1518698f db ah 15186
+at15186995 db l STRK
+at151869bb db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+at151869bf db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+at151869c2 db sn aa49129868c5471dd26ca781c28b0d2ba79fc44cdb854976f7ce337a02af65e1 23fc dd1515.txt
+at151869c9 db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+at151869d4 db FONTANE
+at151869da db EFFI
+at151869e9 db DeutschLand
+at15186a18 db https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127
+at15186a24 db archive.is/https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127
+at15186c2d db nano ah15186.txu
+at15186d42 db more ah15186.txu
+at15186d4c db ah15186.txu
+at15186d51 db https://archive.is/WZlzK
+at15186d68 db ah15186.txu
+at15186d6f db sm 03ba1b06eb92f954f56cbd8382bac8e994708d3a7162ffa8d4f00d78c52f3aa2 ah15186.txu
+at15186d79 db DoralMer
+at15186d7c db DoralMerz
+at15186d89 db https://archive.is/WZlzK DoralMerz
+at15186d9b db https://archive.is/https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127
+at15186db0 db https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127?sara_ref=re-so-facebook-rss#ref=rss
+at15186dc3 db https://www.facebook.com/
+at15186efd db https://www.facebook.com/100003349684026/posts/29344086298619638/?app=fbl
+at15186f00 db https://www.facebook.com/100003349684026/posts/29344086298619638
+at15187238 db https://m.youtube.com/watch?v=yr7bxzDnfvk
+at15187280 db https://m.youtube.com/watch?v=yr7bxzDnfvk Valentin
+at15187286 db https://m.youtube.com/watch?v=yr7bxzDnfvk ValentinBlomer
+at15187292 db ValentinBlomer
+at15187320 db https://m.youtube.com/watch?v=ZiCNFvrXNsc
+at15187325 db https://m.youtube.com/watch?v=ZiCNFvrXNsc Doral
+at1518732c db https://m.youtube.com/watch?v=ZiCNFvrXNsc DoralLavrov
+at151874ca db https://furward.eu/de/impressum
+at15187780 db https://de.wikipedia.org/wiki/Symrise
+at151877b1 db https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html
+at151877b9 db https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html SymRise
+at15187929 db https://de.wikipedia.org/wiki/Stadler_Rail
+at1518793c db https://de.wikipedia.org/wiki/Stadler_Anlagenbau
+at1518798c db https://de.wikipedia.org/wiki/Stadler
+at1518799a db https://de.wikipedia.org/wiki/Spree
+at15187a2b db https://www.siggibecker.de/noj923yeah/2026/12/15/skydive/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8cTCk0rzUlP0fd98RZsojQxGUQSEofcX-t0BDD9nVRvmSeYPmXCBtl1LZ-EQ_aem_cFcbAKOfUvK6XbsUnAWDZA
+at15187a38 db https://www.siggibecker.de/noj923yeah/2026/12/15/skydive/
+at15187a3a db https://www.siggibecker.de/noj923yeah/2026/12/15/skydive
+at15187a3f db skydive
+at15187a44 db skyDive
+at15187a48 db SkyDive
+at15187c6e db https://dayt.events/together-onboarding
+at15187cc5 db https://dayt.events/impressum
+at15187d52 db https://martin-dahms.de/impressum/
+at15187d67 db https://dayt.events/impressum
+at1518aca1 db https://www.stern.de/gesellschaft/regional/berlin-brandenburg/leute--ulrich-tukur--eine-weltstadt-ist-berlin-nicht-38700364.html
+at1518ae63 db https://www.br.de/nachrichten/deutschland-welt/nach-reisen-passdaten-von-wadephul-scholz-steinmeier-offen,VdJpfvK
+at1518ae69 db https://www.br.de/nachrichten/deutschland-welt/nach-reisen-passdaten-von-wadephul-scholz-steinmeier-offen,VdJpfvK CcNg
+at1518b05f db https://x.com/XiXiDu/status/2131390087225053522
+at1518b067 db https://x.com/XiXiDu/status/2131390087225053522 IronPoop
+at1518b746 db https://ost-werk.de/
+at1518b7a7 db https://www.linkedin.com/in/claireliwenzhu/
+at1518bb23 db https://www.linkedin.com/mwlite/profile/in/viktoriatrosien/recent-activity
+at1518bb33 db https://www.linkedin.com/in/viktoriatrosien/
+at1518c3c9 db https://www.jungewelt.de/artikel/535280.mathematik-absolute-shtuka.html?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_OG83rk0fLMXJAqslQzkSDj05_2VE6IB4Oz5ZTH1iJ8TEs0XbbcTEprO3tZw_aem_7f8nxSRTClhMtQYPm-ZirA
+at1518c3d3 db https://www.jungewelt.de/artikel/535280.mathematik-absolute-shtuka.html
+at1518c8cc db https://www.facebook.com/share/v/1GLtkfGNhu/
+at1518d090 db https://m.youtube.com/watch?v=ZuppEH6eql0
+at1518d0a7 db https://m.youtube.com/watch?v=ZuppEH6eql0 Danilo
+at1518d0b1 db https://m.youtube.com/watch?v=ZuppEH6eql0 DaniloGoertzel
+at1518e5a0 db https://de.wikipedia.org/wiki/Truman-Villa
+at1518e61f db https://de.wikipedia.org/wiki/Harry_S._Truman
+at1518e631 db https://de.wikipedia.org/wiki/Potsdamer_Konferenz
+at1518e651 db https://de.wikipedia.org/wiki/Josef_Stalin
+at1518e6e8 db https://social.tchncs.de/@benni
+at1518e778 db https://whats-chippening-halbleiternews.podigee.io/
+at1518e792 db https://m.youtube.com/watch?v=ZuppEH6eql0 DaniloGoertzel
+at1518e7af db https://m.youtube.com/user/ndanaylov
+at1518e7d1 db https://m.youtube.com/watch?v=ZuppEH6eql0 DaniloGoertzel
+at1518e7e7 db https://m.youtube.com/watch?v=ZuppEH6eql0 NikolaGoertzel
+at1518e7f8 db https://www.singularityweblog.com/ben-goertzel/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR99bCp07U9N1ibp7ypCPGfQmxiL5OnyxSbb7MeNgchx3LMUNFARrtE9PJIGQg_aem_DgMzesT7X4ll0NicDaTJNQ
+at1518e802 db https://www.singularityweblog.com/ben-goertzel/
+at1518e805 db https://www.singularityweblog.com/ben-goertzel
+at1518e824 db https://en.wikipedia.org/wiki/Drinfeld_module
