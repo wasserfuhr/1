@@ -1,0 +1,125 @@
+at151a0e09 db https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html
+at151a0e18 db ab :1711
+at151a0e1d db :1711
+at151a0e2a db ah 151a0
+at151a0e35 db l MecArena
+at151a0e3c db EcSeCo
+at151a0e43 db EcSeCo NeSeWe
+at151a0e57 db grep NeSeWe AdXxx.txt
+at151a0e6b db grep Neuro AdXxx.txt
+at151a0e6f db atf9d0721 ab NeuroSemanticWeb
+at151a0ea7 db sn dcf6fc5a10b5ec85858523453cc8bb3920afdaa20ece5ef2270397631c39b5c3 167b dd1519.txt
+at151a0eaa db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+at151a0eae db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+at151a0eb1 db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+at151a0f25 db 60db
+at151a0f29 db
+at151a0f2e db Lachen
+at151a0f32 db LachenIst
+at151a0f38 db LachenIstFalsch
+at151a0f48 db FRATZE
+at151a0f50 db GRIMASSE
+at151a0f53 db LachenIstFalsch
+at151a0f65 db SKULPTUR
+at151a0fd6 db sb ABYSS
+at151a0fdb db ABYSS
+at151a107e db https://de.wikipedia.org/wiki/Boston_Dynamics
+at151a1084 db .etaPlant
+at151a1089 db MetaPlant
+at151a1094 db
+at151a1099 db Guard
+at151a109e db GuardRail
+at151a1195 db
+at151a1199 db Bums
+at151a119d db BumsAnke
+at151a41e8 db https://m.youtube.com/watch?v=0oNqfLl6YPE ... pp=ugUHEgVlbi1HQg%3D%3D
+at151a41ee db https://m.youtube.com/watch?v=0oNqfLl6YPE
+at151a41f4 db https://m.youtube.com/watch?v=0oNqfLl6YPE Ibm
+at151a41f9 db https://m.youtube.com/watch?v=0oNqfLl6YPE IbmArm
+at151a43b3 db https://m.youtube.com/watch?v=WbdsbwTC70o ... pp=ugUHEgVlbi1VUw%3D%3D
+at151a43b8 db https://m.youtube.com/watch?v=WbdsbwTC70o
+at151a43bf db https://m.youtube.com/watch?v=WbdsbwTC70o Pat
+at151a43c4 db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohn
+at151a43ca db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollison
+at151a43d0 db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollisonStripe
+at151a5314 db https://www.facebook.com/share/v/1HzGddjjEw/
+at151a5319 db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollisonStripe
+at151a5325 db https://www.facebook.com/share/v/1HzGddjjEw
+at151a532e db https://www.facebook.com/share/v/1HzGddjjEw Great
+at151a5334 db https://www.facebook.com/share/v/1HzGddjjEw GreatGreat
+at151a533c db https://www.facebook.com/share/v/1HzGddjjEw GreatGreatGreat
+at151a5849 db https://www.facebook.com/share/v/19zA2Nx1xZ/
+at151a584c db https://www.facebook.com/share/v/19zA2Nx1xZ
+at151a5855 db https://www.facebook.com/share/v/19zA2Nx1xZ Stubb
+at151a585b db https://www.facebook.com/share/v/19zA2Nx1xZ StubbAi
+at151a638b db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at151a638e db https://www.facebook.com/share/v/19zA2Nx1xZ/
+at151a63a7 db explain xkcd 3338
+at151a68b1 db https://de.wikipedia.org/wiki/Franz_von_Mendelssohn_der_J%C3%BCngere
+at151a6a2b db Franz_von_Mendelssohn_der_J%C3%BCngere
+at151a6b21 db https://de.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet
+at151a6b28 db Dirichlet
+at151a6b2f db Dirichlet Riemann
+at151a6b55 db Mendelssohn Dirichlet Riemann
+at151a6beb db Mendelssohn DirichletRiemann
+at151a6bee db MendelssohnDirichletRiemann
+at151a6bff db ui MendelssohnDirichletRiemann?
+at151a6c51 db ui MendelssohnDirichletRiemann
+at151a6e17 db https://x.com/rainer/status/2133336647609548864
+at151a6e26 db https://x.com/home
+at151a6e81 db https://www.facebook.com/story.php?story_fbid=10165749316624916 ... id=509034915
+at151a6e95 db https://www.facebook.com/share/p/151uMJZyNUV/
+at151a6e97 db https://www.facebook.com/share/p/151uMJZyNUV
+at151a6ea2 db https://www.facebook.com/
+at151a6eb3 db https://www.linkedin.com/feed/update/urn:li:activity:7539101711257239552/
+at151a6ec6 db https://www.linkedin.com/feed/
+at151a6f10 db https://social.tchncs.de/@rawa/117798457550953334
+at151a6f23 db https://social.tchncs.de/home
+at151a6f37 db https://de.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet
+at151a6f85 db HEBRIDE
+at151a6f88 db HEBRIDEN
+at151a6fb6 db DULEGSTALLENOTENUEBEREINANDER
+at151a70ce db https://de.wikipedia.org/wiki/Andrew_Wiles
+at151a70dd db https://de.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet
+at151a70eb db cat dd151a.txt
+at151a7144 db https://de.wikipedia.org/wiki/Dirichlet
+at151a7159 db https://de.wikipedia.org/wiki/Paul_Mendelssohn-Bartholdy#/media/Datei:Stammbaum.Felix.Mendelssohn.Bartholdy.Dauerausstellung.Kapelle.Dreifaltigkeitskirchhof.I.jpg
+at151a7221 db https://de.wikipedia.org/wiki/Mendelssohn_%28Berliner_Familie%29
+at151a723d db https://de.wikipedia.org/wiki/Friedh%C3%B6fe_vor_dem_Halleschen_Tor#Friedhof_I_der_Dreifaltigkeitsgemeinde
+at151a725f db https://de.wikipedia.org/wiki/Friedh%C3%B6fe_vor_dem_Halleschen_Tor#Friedhof_I_der_Dreifaltigkeitsgemeinde
+at151a7276 db https://de.wikipedia.org/wiki/Paul_Mendelssohn-Bartholdy#/media/Datei:Stammbaum.Felix.Mendelssohn.Bartholdy.Dauerausstellung.Kapelle.Dreifaltigkeitskirchhof.I.jpg
+at151a7287 db https://de.wikipedia.org/wiki/Paul_Mendelssohn-Bartholdy
+at151a72a0 db https://de.wikipedia.org/wiki/Alexander_Mendelssohn
+at151a72be db https://de.wikipedia.org/wiki/Franz_von_Mendelssohn_%28der_%C3%84ltere%29
+at151a72d3 db https://de.wikipedia.org/wiki/Franz_von_Mendelssohn_der_J%C3%BCngere
+at151a72e8 db https://de.wikipedia.org/wiki/Franz_von_Mendelssohn
+at151a72fc db https://chatgpt.com/share/6b225103-31c0-83eb-bdb6-4cb510b0c1a5
+at151a7333 db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR_jjY_yT84cm0M0EzWzanRTPXZ0wNGErALLTFd2_Ag5BfH2GAB_uHd5LRv8aA_aem_2KOxzsGd9vzef2omTtL7Cg
+at151a733e db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/
+at151a7341 db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings
+at151a735e db https://m.facebook.com/siggi.becker/
+at151a7a7a db XPENG
+at151ad6bd db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at151ad6fd db Levent
+at151ad704 db LeventAlpoge
+at151ad71f db https://www.facebook.com/share/v/19zA2Nx1xZ StubbAi
+at151ad747 db grep Stub dd..
+at151ad76e db grep Stub ?d..
+at151ad774 db at107e7265 ab StubenBiber
+at151ad784 db CcFi
+at151ad78c db CcFi CcNg
+at151ad7c2 db grep E.ex dd..
+at151ad7cb db at1519f476 db https://de.wikipedia.org/wiki/Etex_Group
+at151ad7d5 db LUMMA
+at151ad7eb db ETEX
+at151ad801 db https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html
+at151ad835 db at151a6fb6 db DULEGSTALLENOTENUEBEREINANDER
+at151ad8cf db IbmArm
+at151ad920 db Bd
+at151ad925 db BdAi
+at151ad934 db BdKi
+at151ad956 db PAUSNER
+at151ad95f db ARENA
+at151ad96b db sl4
+at151ad99f db CLEMENS
+at151ad9aa db CLEMENS BumsAnke
