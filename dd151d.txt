@@ -1,0 +1,35 @@
+at151d12aa db :0008
+at151d12b4 db ah 151d1
+at151d12bb db l STRK
+at151d12ff db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+at151d1303 db sn e4ded04546fdbe0a3a4ecc56a0e4a935d965d3bc0f870c886c5f3417e55f0ce9 13ff dd151b.txt
+at151d1307 db sn fb2fae57f8d1f41eeefcfc0e5caa37134cfbeecc1759d9c820430eed99d0c55c 19ca dd151a.txt
+at151d130c db sn dcf6fc5a10b5ec85858523453cc8bb3920afdaa20ece5ef2270397631c39b5c3 167b dd1519.txt
+at151d15dc db hallo Manja
+at151d15f2 db hallo Manja- ab montag nachmittag abholen
+at151d15fd db hallo Manja- ab montag nachmittag abholen und bar zahlen
+at151d1628 db hallo Manja- verkauftst Du auch eine karte davon- ich kann ab montag nachmittag abholen und bar zahlen- lg
+at151d1635 db hallo Manja- verkauftst Du auch eine karte davon? ich kann ab montag nachmittag abholen und bar zahlen- lg
+at151d167e db https://www.kleinanzeigen.de/s-anzeige/semperopernball-flanierkarten/3601941543-256-14508
+at151d1e04 db manfred krudDUFT
+at151d1e08 db manfred krud DUFT
+at151d1e0f db manfred krug DUFT
+at151d1e7b db https://m.youtube.com/watch?v=npSjnWlzN20
+at151d1f8d db https://m.youtube.com/watch?v=npSjnWlzN20 KRUG
+at151d1f95 db https://www.siggibecker.de/noj923yeah/2026/12/18/lernen-hiess-in-den-vergangenen-jahrhunderten/
+at151d1fa6 db https://www.siggibecker.de/
+at151d1fbb db https://m.youtube.com/watch?v=npSjnWlzN20
+at151d2000 db https://www.freiheit.org/de/event/mut-zur-richtungsentscheidung
+at151d2013 db https://www.freiheit.org/de/veranstaltungen?ort=deutschland
+at151d50a2 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at151d50ac db https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html
+at151d551e db https://www.openstreetmap.org/#map=18/52.397907/12.980003
+at151d555a db https://en.wikipedia.org/wiki/Archie_Shepp
+at151d9be5 db https://dschungel-anderswelt.de/20261209/fuer-ulrich-siegmunds-sieg-der-afd-bedankt-er-sich-von-schwarzem-herzen/
+at151d9ccb db Ach
+at151d9cd3 db AchAlban
+at151da296 db
+at151da29e db Fahr
+at151da2a4 db FahrStuh
+at151da2a9 db FahrStuhl
+at151da2b0 db FahrStuhlPaule
