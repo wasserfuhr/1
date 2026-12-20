@@ -1,0 +1,500 @@
+   26  db [ohne vorgeschriebene Marschroute]
+   27  db BEGUETERT
+   28  db [Berlin, im November 1861]
+   29  db [Berlin, im Dezember nx7e]
+   30  db https://de.wikipedia.org/wiki/Spezial:Suche?search=Vetturine+ ... fulltext=Artikel+suchen fulltext=Search ns0=1
+   31  db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+Volksausgabe#google_vignette
+   32  db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+Volksausgabe
+   33  db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+zweiten+Auflage
+   34  db http://www.zeno.org/Literatur/M/Fontane,+Theodor/Reisebilder/Wanderungen+durch+die+Mark+Brandenburg/Die+Grafschaft+Ruppin/%5BVorworte%5D/Vorwort+zur+ersten+Auflage
+   35  db https://www.kayed-soehne.de/impressum/
+   36  db Erst
+   37  db ErstSchlag
+   38  db https://m.youtube.com/@ThisWeekinAIPodcast
+   39  db
+   40  db :1609
+   41  db ah 15160
+   42  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+   43  db sn 670ea55b629dfcb55cfa68465733c1bcd62454037ca4d2b183dcbf5864e141be 11ab dd1512.txt
+   44  db sn 01d6742528a0105eccab3360448f364c1c15964fb391be49b104cb1b96eecf06 1665 dd1513.txt
+   45  db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+   46  db sn aa49129868c5471dd26ca781c28b0d2ba79fc44cdb854976f7ce337a02af65e1 23fc dd1515.txt
+   47  db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+   48  db sn 01d6742528a0105eccab3360448f364c1c15964fb391be49b104cb1b96eecf06 1665 dd1513.txt
+   49  db sn 670ea55b629dfcb55cfa68465733c1bcd62454037ca4d2b183dcbf5864e141be 11ab dd1512.txt
+   50  db https://www1.wdr.de/daserste/hartaberfair/haf360/hart-aber-fair-360-mit-marvin-schulz-100.html
+   51  db marvin-schulz-100.html
+   52  db marvin-schulz-100
+   53  db marvin-schulz
+   54  db marvinSchulz
+   55  db AppleGcp
+   56  db AppleGcp 1GIGA
+   57  db https://www.zeit.de/feuilleton/2026-08/castrum-verlag-rechte-buecher-maximilian-krah-hans-thomas-tillschneider
+   58  db https://www.youtube.com/watch?v=Fdizo1iO-Yc
+   59  db tummeln
+   60  db https://m.youtube.com/watch?v=0gyrFTFSWJI
+   61  db https://www.podcast.de/episode/712843040/fortschritt-wert-vielseitigkeit
+   62  db BumsRico
+   63  db ScCon
+   64  db PixelBube
+   65  db PixelBube?
+   66  db https://de.wikipedia.org/wiki/Grad_Baum%C3%A9
+   67  db https://de.wikipedia.org/wiki/Hektografie
+   68  db NATORE
+   69  db CurtyCult?
+   70  db CurryCult?
+   71  db KOESER
+   72  db https://de.wikipedia.org/wiki/Wasserglas
+   73  db https://de.wikipedia.org/wiki/Grad_Baum%C3%A9
+   74  db https://de.wikipedia.org/wiki/Hektografie
+   75  db https://de.wikipedia.org/wiki/Sebastian_Hennig_%28Maler%29
+   76  db PETENK
+   77  db wie das klappern
+   78  db wie das klappern derkugeln
+   79  db wie das klappern der kugeln
+   80  db wie das klappern der kugeln aneinander
+   81  db PETENK
+   82  db wie das klappern der kugeln aneinander
+   83  db qdb
+   84  db
+   85  db die fuesse
+   86  db die fuesse grad
+   87  db klackern
+   88  db klackern aus dem strom
+   89  db MenschenStrom
+   90  db ZeitStrom
+   91  db http://zukunftsflieger.de/belugawal
+   92  db PETENK
+   93  db klacl
+   94  db klack
+   95  db
+   96  db PETENK
+   97  db klack
+   98  db klackklack
+   99  db https://www.facebook.com/story.php?story_fbid=2607277849695744 ... id=391950357895182
+  100  db https://www.facebook.com/story.php?story_fbid=2607277849695744 ... id=391950357895182 ORCHARD
+  101  db
+  102  db dieser eine ort
+  103  db globale verdichtung
+  104  db ewigkeit
+  105  db form
+  106  db
+  107  db 888
+  108  db Bums
+  109  db BumsAnke
+  110  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  111  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  112  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  113  db sn 01d6742528a0105eccab3360448f364c1c15964fb391be49b104cb1b96eecf06 1665 dd1513.txt
+  114  db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+  115  db sn aa49129868c5471dd26ca781c28b0d2ba79fc44cdb854976f7ce337a02af65e1 23fc dd1515.txt
+  116  db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+  117  db sn aa49129868c5471dd26ca781c28b0d2ba79fc44cdb854976f7ce337a02af65e1 23fc dd1515.txt
+  118  db sn 610f7cff54204c7452b49be7a23bd5b912557716eb4b6c4c6af637ac5362999b 404 dd1514.txt
+  119  db sn 01d6742528a0105eccab3360448f364c1c15964fb391be49b104cb1b96eecf06 1665 dd1513.txt
+  120  db exposure
+  121  db public
+  122  db LinChen
+  123  ls
+  124  history
+  125  db 515 history
+  126  history
+  127  db 517 history
+  128  history
+  129  455
+  130  db 455
+  131  db PixelBube
+  132  ab BumsAnke
+  133  db ab BumsAnke
+  134  db BumsAnke
+  135  db Epic
+  136  db EpicSte
+  137  db EpicSteJu
+  138  cat dd1516.txt
+  139  db cat dd1516.txt
+  140  db at15167d6f db https://m.youtube.com/watch?v=PJl4T1vZ-nI EpicSteJu
+  141  db
+  142  db LustReise
+  143  db md1214 LustReise
+  144  db md1214 LustReise md1218 TrueManHaus
+  145  db :1801
+  146  db ah 15177
+  147  db Velten
+  148  db VeltenMark
+  149  db s VeltenMark
+  150  db m re6 de nor
+  151  db notanicefeeling
+  152  db LustReise
+  153  db https://www.facebook.com/668725636/posts/10176455313420637/?app=fbl
+  154  db https://www.facebook.com/668725636/posts/10176455313420637/
+  155  db https://www.facebook.com/668725636/posts/10176455313420637
+  156  db https://www.facebook.com/668725636/posts/10176455313420637 notanicefeeling
+  157  db https://www.facebook.com/share/v/1bh42UFgUN/
+  158  db https://www.facebook.com/share/v/1bh42UFgUN/ BbcMail
+  159  db Lesley
+  160  db LesleyJudd
+  161  db https://www.facebook.com/share/v/1bh42UFgUN
+  162  db https://www.facebook.com/share/v/1bh42UFgUN LesleyJudd
+  163  db https://www.facebook.com/share/v/1E8wY7xgcM/
+  164  db https://www.facebook.com/share/v/1E8wY7xgcM
+  165  db https://www.facebook.com/share/v/1E8wY7xgcM POOL
+  166  db https://www.facebook.com/share/v/1E8wY7xgcM DiyPool
+  167  db https://www.facebook.com/share/v/1Fc4bFJWMk
+  168  db nich
+  169  db nich rollenbasiert
+  170  db NoMic
+  171  db :2352
+  172  db ah 1517c
+  173  db l STRK
+  174  cat dd1517.txt
+  175  db WUSTRAU
+  176  db https://de.wikipedia.org/wiki/Schienenpersonennahverkehr
+  177  db https://de.wikipedia.org/wiki/Wustrau-Altfriesack
+  178  db https://de.wikipedia.org/wiki/Deutsche_Richterakademie
+  179  db https://www.deutsche-richterakademie.de/home/impressum/
+  180  db https://www.deutsche-richterakademie.de/
+  181  db https://lexifina.com/blog/logical-errors-in-us-law
+  182  db https://www.legalengine.co.uk/legal-lean/
+  183  db https://www.siggibecker.de/noj923yeah/2026/12/10/lean-und-recht/
+  184  db https://www.siggibecker.de/noj923yeah/tag/digitales-partikulargericht/
+  185  db https://www.siggibecker.de/noj923yeah/2026/12/10/lean-und-recht/
+  186  db https://www.siggibecker.de/noj923yeah/
+  187  db https://www.siggibecker.de/
+  188  db verlorenort
+  189  db https://de.wikipedia.org/wiki/Frank-Peter_Hansen
+  190  db verlorenort RANZIG
+  191  db https://de.wikipedia.org/wiki/Liste_der_Naturdenkmale_in_Kremmen
+  192  db https://www.facebook.com/share/v/1ETn9XvS6r/
+  193  db https://www.facebook.com/share/v/1ETn9XvS6r
+  194  db to
+  195  db to come up with some interesting
+  196  db to come up with some interesting thoughts
+  197  db come up with some interesting thoughts
+  198  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  199  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  200  db Mensch
+  201  db MenschHeit
+  202  cat dd1518.txt
+  203  db cat dd1518.txt
+  204  cat dd1517.txt
+  205  db cat dd1517.txt
+  206  db at151721a6 db BumsAnke
+  207  cat dd1519.txt
+  208  db cat dd1519.txt
+  209  grep MenschHeit dd*
+  210  db grep MenschHeit dd..
+  211  db at14791de0 db AbSchiedVonDerMenschHeit 
+  212  cat dd1479.txt
+  213  db cat dd1479.txt
+  214  db at14792381 db hey ich freu mich sehr auf ein wiedersehn- wieder elf in wittenau unten? welcher tag?
+  215  db at14791de0 db AbSchiedVonDerMenschHeit
+  216  db https://m.youtube.com/watch?v=9X1UWPq0pKU&t=1814s ... pp=ugUEEgJkZQ%3D%3D
+  217  db https://m.youtube.com/watch?v=9X1UWPq0pKU ... t=1814s ... pp=ugUEEgJkZQ%3D%3D
+  218  db https://m.youtube.com/watch?v=9X1UWPq0pKU#t=1814s
+  219  db https://m.youtube.com/watch?v=9X1UWPq0pKU
+  220  db https://m.youtube.com/watch?v=9X1UWPq0pKU PipDenkt
+  221  db PipDenkt
+  222  db at14791de0 db AbSchiedVonDerMenschHeit
+  223  db PipDenkt AbSchiedVonDerMenschHeit
+  224  db Tim
+  225  db TimWu
+  226  db https://apokalypse-und-filterkaffee.podigee.io/#latest-episode
+  227  db https://studio-bummens.de/produktionen/spotify-podcast/apokalypse-filterkaffee/
+  228  db
+  229  db grepTip
+  230  db grep Tip AdXxx.txt
+  231  grep Tip AdXxx.txt
+  232  grep kTip AdXxx.txt
+  233  db grep kTip AdXxx.txt
+  234  grep kTip ?d*
+  235  db DIHK-Gast
+  236  db bit
+  237  db bitfix
+  238  db bitFix
+  239  db bitFixNow
+  240  db BitFixNow
+  241  db BitFixNow?
+  242  db bitFixNow?
+  243  cat dd1519.txt
+  244  db cat dd1519.txt
+  245  db https://celis.institute/
+  246  db LABER
+  247  ab KARRIERE
+  248  db ab KARRIERE
+  249  db KARRIERE
+  250  db Heidi
+  251  db HeidiHipp
+  252  db https://de.wikipedia.org/wiki/Haus_der_Deutschen_Wirtschaft
+  253  db https://www.wikidata.org/wiki/Special:EntityPage/Q1590742
+  254  db Q1590742
+  255  db primtf %x 1590742
+  256  db printf %x 1590742
+  257  printf %x 1590742
+  258  db 1845d6~
+  259  db 1845d6 HauDeWi
+  260  db qx1845d6 HauDeWi
+  261  db l HauDeWi
+  262  db https://de.wikipedia.org/wiki/Deutsche_Industrie-_und_Handelskammer
+  263  db DkTalk
+  264  db https://www.abgeordnetenwatch.de/recherchen/interessenkonflikte/der-ki-staatssekretaer-und-sein-privates-ki-investment
+  265  db aiConomix
+  266  db AnKno
+  267  db https://chatgpt.com/share/6b225103-31c0-83eb-bdb6-4cb510b0c1a5
+  268  db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8BLkAVb7lKaZp3uQc7faytYCYt5Z84xJUQl_iWtWPkw1qL90zAH-OPXyd1Hg_aem_OcQXYCFgj3TniVmvdR83Pg
+  269  db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings/
+  270  db https://www.siggibecker.de/noj923yeah/2026/12/16/morgenramblings
+  271  db https://single-market-economy.ec.europa.eu/publications/industrial-accelerator-act_en
+  272  db https://www.linkedin.com/in/annette-knobloch-20210ab7/
+  273  db
+  274  db :1515
+  275  db ah 1519f
+  276  db https://www.linkedin.com/in/mareike-dillmann-395787ba?originalSubdomain=de
+  277  db https://www.linkedin.com/in/mareike-dillmann-395787ba
+  278  db https://de.wikipedia.org/wiki/Etex_Group
+  279  db Cedrik
+  280  db Cedric
+  281  db CedricVon
+  282  db CedricVonDer
+  283  db CedricVonDerHee
+  284  db CedricVonDerHel
+  285  db CedricVonDerHellen
+  286  db ZIEL
+  287  db AGENDA
+  288  db Rolanf
+  289  db Roland
+  290  db RolandStein
+  291  db https://de.wikipedia.org/wiki/Hightech_Agenda
+  292  db
+  293  db  la
+  294  db Bla
+  295  db BlaBla
+  296  db https://de.wikipedia.org/wiki/Vacuumschmelze
+  297  db https://de.wikipedia.org/wiki/Mercator_Institute_for_China_Studies
+  298  grep Shtu dd*
+  299  db grep Shtu dd..
+  300  db https://en.wikipedia.org/wiki/Drinfeld_module
+  301  db https://en.wikipedia.org/wiki/Drinfeld_module SHTI
+  302  db https://en.wikipedia.org/wiki/Drinfeld_module SHTU
+  303  db https://en.wikipedia.org/wiki/Drinfeld_module SHTUKA
+  304  db https://en.wikipedia.org/wiki/Vladimir_Drinfeld
+  305  db https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html
+  306  ab :1711
+  307  db ab :1711
+  308  db :1711
+  309  db ah 151a0
+  310  db l MecArena
+  311  db EcSeCo
+  312  db EcSeCo NeSeWe
+  313  grep NeSeWe AdXxx.txt
+  314  db grep NeSeWe AdXxx.txt
+  315  grep Neuro AdXxx.txt
+  316  db grep Neuro AdXxx.txt
+  317  db atf9d0721 ab NeuroSemanticWeb
+  318  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  319  db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+  320  db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+  321  db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+  322  db sn dcf6fc5a10b5ec85858523453cc8bb3920afdaa20ece5ef2270397631c39b5c3 167b dd1519.txt
+  323  db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+  324  db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+  325  db sn c831692c8ddc0edd69f8d1dff0cbe79e47c52ebac511bd1018ebbcdbb17ee883 c4b dd1516.txt
+  326  db 60db
+  327  db
+  328  db Lachen
+  329  db LachenIst
+  330  db LachenIstFalsch
+  331  db FRATZE
+  332  db GRIMASSE
+  333  db LachenIstFalsch
+  334  db SKULPTUR
+  335  db sb ABYSS
+  336  db ABYSS
+  337  db https://de.wikipedia.org/wiki/Boston_Dynamics
+  338  db .etaPlant
+  339  db MetaPlant
+  340  db
+  341  db Guard
+  342  db GuardRail
+  343  db
+  344  db Bums
+  345  db BumsAnke
+  346  db https://m.youtube.com/watch?v=0oNqfLl6YPE ... pp=ugUHEgVlbi1HQg%3D%3D
+  347  db https://m.youtube.com/watch?v=0oNqfLl6YPE
+  348  db https://m.youtube.com/watch?v=0oNqfLl6YPE Ibm
+  349  db https://m.youtube.com/watch?v=0oNqfLl6YPE IbmArm
+  350  https://m.youtube.com/watch?v=WbdsbwTC70o ... pp=ugUHEgVlbi1VUw%3D%3D
+  351  db https://m.youtube.com/watch?v=WbdsbwTC70o ... pp=ugUHEgVlbi1VUw%3D%3D
+  352  db https://m.youtube.com/watch?v=WbdsbwTC70o
+  353  db https://m.youtube.com/watch?v=WbdsbwTC70o Pat
+  354  db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohn
+  355  db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollison
+  356  db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollisonStripe
+  357  db https://www.facebook.com/share/v/1HzGddjjEw/
+  358  db https://m.youtube.com/watch?v=WbdsbwTC70o PatJohnCollisonStripe
+  359  db https://www.facebook.com/share/v/1HzGddjjEw
+  360  db https://www.facebook.com/share/v/1HzGddjjEw Great
+  361  db https://www.facebook.com/share/v/1HzGddjjEw GreatGreat
+  362  db https://www.facebook.com/share/v/1HzGddjjEw GreatGreatGreat
+  363  db https://www.facebook.com/share/v/19zA2Nx1xZ/
+  364  db https://www.facebook.com/share/v/19zA2Nx1xZ
+  365  db https://www.facebook.com/share/v/19zA2Nx1xZ Stubb
+  366  db https://www.facebook.com/share/v/19zA2Nx1xZ StubbAi
+  367  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  368  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  369  db Levent
+  370  db LeventAlpoge
+  371  cat dd151a.txt
+  372  db https://www.facebook.com/share/v/19zA2Nx1xZ StubbAi
+  373  grep Stub dd*
+  374  db grep Stub dd..
+  375  grep Stub ?d*
+  376  db grep Stub ?d..
+  377  db at107e7265 ab StubenBiber
+  378  db CcFi
+  379  db CcFi CcNg
+  380  grep E.ex dd*
+  381  db grep E.ex dd..
+  382  db at1519f476 db https://de.wikipedia.org/wiki/Etex_Group
+  383  db LUMMA
+  384  db ETEX
+  385  db https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html
+  386  cat dd151a.txt
+  387  db at151a6fb6 db DULEGSTALLENOTENUEBEREINANDER
+  388  db IbmArm
+  389  db Bd
+  390  db BdAi
+  391  db BdKi
+  392  db PAUSNER
+  393  db ARENA
+  394  db sl4
+  395  db CLEMENS
+  396  db CLEMENS BumsAnke
+  397  db
+  398  db Kling
+  399  db KlingKlang
+  400  db
+  401  db Klack
+  402  db KlackKlack
+  403  db
+  404  db KlingKlang
+  405  db KlackKlack
+  406  db
+  407  db :1158
+  408  db ah 151b1
+  409  db l STRK
+  410  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  411  db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+  412  db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+  413  db sn dcf6fc5a10b5ec85858523453cc8bb3920afdaa20ece5ef2270397631c39b5c3 167b dd1519.txt
+  414  db sn fb2fae57f8d1f41eeefcfc0e5caa37134cfbeecc1759d9c820430eed99d0c55c 19ca dd151a.txt
+  415  db sn dcf6fc5a10b5ec85858523453cc8bb3920afdaa20ece5ef2270397631c39b5c3 167b dd1519.txt
+  416  db sn 74bb2d32167b17de900d8dbcec564ff62c7223c8ac156c3fa5a62f1d794a043d 187e dd1518.txt
+  417  db sn 59c37228b68877d5f1d560bd3ffb80b541017126f345da0ab6d8a9213c3071e2 db8 dd1517.txt
+  418  db GIO
+  419  db AugenArsch
+  420  db MATTE
+  421  db ORNAMENT
+  422  db
+  423  db Mein
+  424  db MeinFocus
+  425  db MeinFocusIst
+  426  db MeinFocusIstSein
+  427  db
+  428  db :1340
+  429  db ah 151b2
+  430  db l STRK
+  431  cat dd151b.txt
+  432  db cat dd151b.txt
+  433  db MeinFocusIstSein
+  434  db
+  435  db Aussen
+  436  db AussenHandel
+  437  db https://de.wikipedia.org/wiki/Bodum
+  438  db https://de.wikipedia.org/wiki/Flughafen_Bodrum-Milas
+  439  db https://de.wikipedia.org/wiki/Flughafen_Bodrum-Milas BJV
+  440  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  441  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  442  db https://www.facebook.com/share/v/1Cbjzf9dqQ/
+  443  db https://www.facebook.com/share/v/1Cbjzf9dq
+  444  db https://www.facebook.com/share/v/1Cbjzf9dqQ Jung
+  445  db https://www.facebook.com/share/v/1Cbjzf9dqQ JungChild
+  446  db https://www.facebook.com/share/v/1Cbjzf9dqQ JungKind
+  447  db MeinFocusIstSein
+  448  db https://www.facebook.com/share/v/1Cbjzf9dqQ CgJung
+  449  db https://m.youtube.com/watch?v=GZ5yON9Bhpk
+  450  db https://www.facebook.com/reel/2510127629516967/?app=fbl
+  451  db https://www.facebook.com/reel/2510127629516967/
+  452  db https://www.facebook.com/reel/2510127629516967
+  453  db RUPPIN
+  454  db https://www.facebook.com/reel/2510127629516967 Slop
+  455  db https://www.facebook.com/reel/2510127629516967 SlopCore
+  456  db CLEMENS
+  457  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  458  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  459  db https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html
+  460  db https://www.openstreetmap.org/#map=18/52.397907/12.980003
+  461  db https://en.wikipedia.org/wiki/Archie_Shepp
+  462  db https://dschungel-anderswelt.de/20261209/fuer-ulrich-siegmunds-sieg-der-afd-bedankt-er-sich-von-schwarzem-herzen/
+  463  db Ach
+  464  db AchAlban
+  465  db
+  466  db Fahr
+  467  db FahrStuhl
+  468  db FahrStuhlPaule
+  469  db
+  470  db :1904
+  471  db ah 151e1
+  472  db l STRK
+  473  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  474  db sn fb2fae57f8d1f41eeefcfc0e5caa37134cfbeecc1759d9c820430eed99d0c55c 19ca dd151a.txt
+  475  db sn e4ded04546fdbe0a3a4ecc56a0e4a935d965d3bc0f870c886c5f3417e55f0ce9 13ff dd151b.txt
+  476  db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+  477  db sn 535279dd9744292bca8647312ab03b8c881b48c7979f5ccb5ef89b7204c18ad1 827 dd151d.txt
+  478  db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+  479  db sn e4ded04546fdbe0a3a4ecc56a0e4a935d965d3bc0f870c886c5f3417e55f0ce9 13ff dd151b.txt
+  480  db sn fb2fae57f8d1f41eeefcfc0e5caa37134cfbeecc1759d9c820430eed99d0c55c 19ca dd151a.txt
+  481  db https://www.doppelgaenger.io/
+  482  db https://www.lbi.org/de/news/von-voss-wittig/
+  483  db Peter
+  484  db PeterWittig
+  485  db
+  486  db treffungen
+  487  db treffungen in
+  488  db treffungen in bahnen
+  489  db treffungen inbahnen
+  490  db treffungeninbahnen
+  491  db https://en.wikipedia.org/wiki/Denver_International_Airport
+  492  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  493  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  494  db https://en.wikipedia.org/wiki/It%27s_Over_9000!
+  495  db https://en.wikipedia.org/wiki/It%27s_Over_9000%23
+  496  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  497  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  498  db https://m.youtube.com/watch?v=eVI9cKFtUjc
+  499  #https://m.youtube.com/watch?v=eVI9cKFtUjc&pp=ugUHEgVlbi1VUw%3D%3D
+  500  db https://m.youtube.com/watch?v=eVI9cKFtUjc JEPA
+  501  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  502  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  503  db https://www.facebook.com/share/r/1CYUrPQ4DV/
+  504  db https://www.facebook.com/share/r/1CYUrPQ4DV
+  505  db https://www.facebook.com/share/r/1CYUrPQ4DV Hbf
+  506  db https://www.facebook.com/share/r/1CYUrPQ4DV HbfFox
+  507  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  508  db sn e4ded04546fdbe0a3a4ecc56a0e4a935d965d3bc0f870c886c5f3417e55f0ce9 13ff dd151b.txt
+  509  db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+  510  db sn 535279dd9744292bca8647312ab03b8c881b48c7979f5ccb5ef89b7204c18ad1 827 dd151d.txt
+  511  db sn 8c8e51f555d9334d3fa8c4307e74d014cad14eeb508972da237ca8ce228ed57b 49a dd151e.txt
+  512  db sn 535279dd9744292bca8647312ab03b8c881b48c7979f5ccb5ef89b7204c18ad1 827 dd151d.txt
+  513  db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+  514  db sn e4ded04546fdbe0a3a4ecc56a0e4a935d965d3bc0f870c886c5f3417e55f0ce9 13ff dd151b.txt
+  515  db Da
+  516  db DaEsel
+  517  db axiome
+  518  history
+  519  db 518 history
+  520  ls
+  521  db ls
+  522  db hisBoneAd1510.txu
+  523  db hisBoneAd1518.txu
+  524  sm hisBoneAd1518.txu
+  525  history>>hisBoneAd1518.txu
