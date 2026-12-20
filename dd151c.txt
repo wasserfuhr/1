@@ -1,0 +1,52 @@
+at151c130f db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at151c1315 db https://www.facebook.com/share/v/1Cbjzf9dqQ/
+at151c131d db https://www.facebook.com/share/v/1Cbjzf9dqQ
+at151c1330 db https://www.facebook.com/share/v/1Cbjzf9dqQ Jung
+at151c1338 db https://www.facebook.com/share/v/1Cbjzf9dqQ JungChild
+at151c133f db https://www.facebook.com/share/v/1Cbjzf9dqQ JungKind
+at151c1347 db MeinFocusIstSein
+at151c1351 db https://www.facebook.com/share/v/1Cbjzf9dqQ CgJung
+at151c1559 db https://m.youtube.com/watch?v=GZ5yON9Bhpk
+at151c1b5a db https://www.facebook.com/reel/2510127629516967/?app=fbl
+at151c1b5f db https://www.facebook.com/reel/2510127629516967/
+at151c1b63 db https://www.facebook.com/reel/2510127629516967
+at151c1b6b db RUPPIN
+at151c1b72 db https://www.facebook.com/reel/2510127629516967 Slop
+at151c1b77 db https://www.facebook.com/reel/2510127629516967 SlopCore
+at151c1b7f db CLEMENS
+at151c23c3 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at151c23c9 db https://www.facebook.com/markrhavens/reels/
+at151c23d0 db SLOP
+at151c24ab db https://m.youtube.com/watch?v=_wuA7EWcpIM
+at151c24b1 db https://m.youtube.com/watch?v=_wuA7EWcpIM Lejeune
+at151c24c2 db https://m.youtube.com/watch?v=_wuA7EWcpIM LejeuneNothdurft
+at151c443f db BlockEpiphanien
+at151c4554 db https://www.boell.de/de/2026/12/02/warum-es-mehr-unabhaengigkeit-bei-webdaten-braucht
+at151c4a84 db https://launchdarkly.com/about-us/
+at151c4aa5 db https://launchdarkly.com/pa/b/homepaged/
+at151c4aba db https://www.rosalux.de/veranstaltung/es_detail/news_55501/the-automaton-and-the-real-navigating-exocapitalism-accelerationism-and-machinic-materialism?cHash=444d9c2771bd4d07689c726b24cd649f
+at151c4b72 db https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html
+at151c4c2b db
+at151c4c2f db Ver
+at151c4c35 db VerSchnauf
+at151c4c3a db VerSchnaufPause
+at151c4fae db https://de.wiktionary.org/wiki/Verschnaufpause
+at151c500c db https://www.siggibecker.de/noj923yeah/2026/12/18/die-wunschmachine/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR9AIFG8_Eb7u-utdPEG53fR8aGTeNLMZYbh7Mj_mFfK4vPnBzZcN-5fGCp6_w_aem_po61XfzzK6P6WTXqkB6Oig
+at151c5020 db https://www.siggibecker.de/noj923yeah/2026/12/18/die-wunschmachine/
+at151c537e db https://chatgpt.com/share/6b24f441-28f8-83eb-b3d4-8214b6bc1981
+at151c5383 db
+at151c5389 db Bundes
+at151c538d db BundesRat
+at151c80c4 db https://www.wikidata.org/wiki/Special:EntityPage/Q89428939
+at151c80e8 db Q89428939
+at151c80ff db printf %x 89428939
+at151c8104 db 55493cb~
+at151c829e db https://www.bundesrat.de/DE/bundesrat/sekretariat/p/p.html
+at151c8c7b db https://de.wikipedia.org/wiki/Constanze_Geiert
+at151c8c99 db https://www.bundesrat.de/SharedDocs/personen/DE/laender/sn/kraushaar-regina.html
+at151c9095 db https://www.bundesrat.de/DE/bundesrat/mitglieder/mitglieder-node.html?param1=state-14
+at151c9b8b db https://de.wikipedia.org/wiki/Ulrich_Siegmund#cite_ref-7
+at151c9b8e db https://de.wikipedia.org/wiki/Ulrich_Siegmund
+at151c9e42 db https://www.clausewitz-gesellschaft.de/ein-selbstbewusster-riese-mit-strategischen-zielen-11-clausewitz-strategiegespraeche/
+at151c9e49 db Henning
+at151c9e50 db HenningBaumeister
