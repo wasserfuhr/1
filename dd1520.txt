@@ -1,0 +1,39 @@
+at15204837
+at15204839 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at15204859 db sn 357b59e7c42bc9b6a3363d4866e8e82dc319b41d97d612c42b2b6703f0480b0f 1b90 dd151f.txt
+at1520485e db sn 8c8e51f555d9334d3fa8c4307e74d014cad14eeb508972da237ca8ce228ed57b 49a dd151e.txt
+at15204862 db sn 535279dd9744292bca8647312ab03b8c881b48c7979f5ccb5ef89b7204c18ad1 827 dd151d.txt
+at15204866 db sn 1ca4c8005f71f5e69ad87a6b04e1467418b362b11b624a84db229328cadd1d8d c79 dd151c.txt
+at15206012 db https://apokalypse-und-filterkaffee.podigee.io/2042-soders-luste-mit-markus-feldenkirchen
+at15206024
+at15206026 db
+at1520602b db Semper
+at15206030 db SemperProve
+at15206034 db SemperProbe
+at15206039 db SemProbe
+at1520603d db SemProve
+at152061d8 db https://de.wikipedia.org/wiki/Sebastian_Scheel_%28Politiker%29
+at1520625f db
+at15206264 db Axion
+at15206266 db Axionm
+at1520626b db Axiom
+at15206270 db Axiomatic
+at15206276 db AxiomaticCorpus
+at152076cc db https://m.youtube.com/watch?v=pWkXNx_jIOw ... pp=ygULQnJlaXRlbmJ1Y2g%3D
+at152076d0 db https://m.youtube.com/watch?v=pWkXNx_jIOw
+at152076d6 db https://m.youtube.com/watch?v=pWkXNx_jIOw Breiten
+at152076da db https://m.youtube.com/watch?v=pWkXNx_jIOw BreitenBuch
+at152079c2 db https://m.youtube.com/watch?v=6HfxKMzLQ6M
+at152079cc db https://m.youtube.com/watch?v=6HfxKMzLQ6M BreitenBuch
+at15207a6a db https://m.youtube.com/watch?v=6HfxKMzLQ6M BreitenBuch STADLER
+at1520ac09 db https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html
+at1520ac21 db cat dd1520.txt
+at1520bece db https://m.youtube.com/watch?v=21Ds4i5s_MY
+at1520bed4 db https://m.youtube.com/watch?v=21Ds4i5s_MY MADEIRA
+at1520d849 db https://m.youtube.com/watch?v=5H0cnX_3Yxw
+at1520d853 db https://m.youtube.com/watch?v=5H0cnX_3Yxw PONOCCHIO
+at1520d857 db https://m.youtube.com/watch?v=5H0cnX_3Yxw PORNOCCHIO
+at1520def5 db ARNE
+at1520e480 db https://m.youtube.com/watch?v=ydb-Hs4bjTk
+at1520e486 db https://m.youtube.com/watch?v=ydb-Hs4bjTk Hoecke
+at1520e48a db https://m.youtube.com/watch?v=ydb-Hs4bjTk HoeckeAwef
