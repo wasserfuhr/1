@@ -1,0 +1,56 @@
+at152604d2 db https://gaganielsen.com/
+at1526054d db GIO
+at1526055a db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+at1526055d db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+at15260560 db sn 33509d4bbdafe4cda505fdb7bb4b1bde9f1e088c486b444268a9513ffd94d062 1050 dd1523.txt
+at15260567 db sn c4c9952495583f9aab6f8f8e96fed11516c6fb5896df73f96d171413e6c29f1c 1de dd1522.txt
+at15260968 db https://www.facebook.com/share/r/16WFwQ9Aw9m/
+at1526096b db https://www.facebook.com/share/r/16WFwQ9Aw9m
+at15260973 db https://www.facebook.com/share/r/16WFwQ9Aw9m RATLOG
+at1526311d db dieser eine feiertagswunsch zu viel
+at15263131 db Inri
+at15263136 db InriExit
+at152636b0 db https://www.facebook.com/share/v/1AHjWjJJJX/
+at152636b4 db https://www.facebook.com/share/v/1AHjWjJJJX
+at15263a21 db https://de.wikipedia.org/wiki/Deep_Impact_%28Film%29
+at15263a4c db https://de.wikipedia.org/wiki/Deep_Impact
+at15263a55 db https://de.wikipedia.org/wiki/Deep_Impact_%28Pferd%29
+at15264e13 db
+at1526519a db PLITVICE
+at1526519f db PLITVICE?
+at15266489 db dbcheck
+at1526648d db dbcheck
+at15266492 db check
+at152664a4 db check and suggest a good prompt
+at152664c6 db https://github.com/wasserfuhr/1
+at152664c9 db https://github.com/wasserfuhr
+at152664d4 db rawa
+at15266918 db
+at15266925 db Tines
+at1526692d db TinesTochter
+at1526e587 db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at1526e58b db TinesTochter
+at1526e58d db
+at1526e595 db :1058
+at1526e59f db ah 1526e
+at1526e5a5 db l STRK
+at1526e856 db KNOFLACHER
+at1526e85c db
+at1526e861 db Auto
+at1526e864 db AutoHass
+at1526e8e4 db https://www.siggibecker.de/noj923yeah/
+at1526eaa8 db https://de.wikipedia.org/wiki/Metamizol-Natrium
+at1526eaaf db https://de.wikipedia.org/wiki/Metamizol-Natrium Novalgin
+at1526ec83 db history .. grep /dd
+at1526ec9d db grep /dd hi..
+at1526eca5 db Ina
+at1526eca8 db InaVon
+at1526ecad db hisBoneAd1510.txu: 371 curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+at1526ecb7 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+at1526ecc4 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+at1526ece3 db https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+at1526ecfc db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151e.txt
+at1526ed08 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151f.txt
+at1526edae db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1522.txt
+at1526edc6 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1521.txt
+at1526ee40 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1523.txt
