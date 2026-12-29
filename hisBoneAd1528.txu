@@ -1,0 +1,500 @@
+  113  db sn 83bd3c7fb0848d8d848824416170dcf491a0adf8398fa9d12d26673439853118 7f0 dd1520.txt
+  114  db https://x.com/ushi_butyo/status/2135665466337116594
+  115  grep Wett AdXxx.txt
+  116  db grep Wett AdXxx.txt
+  117  grep Wett *d*.txt
+  118  db atc1c4b33 ab AtomWette
+  119  grep Wett *d*.txt
+  120  db atc078548 ab 4JensBemme[t=@jeb_140] im BackUp seh ich https://sl4.eu/ay/c/EastingHouse.txt vom [[22. M%C3%A4arz]] [[2010]] x mit PruefSumme[sha256sum]=a5c3e76d3ac0a4c677d978f81af65a8a42c905aa294982b01dc7f839831f79c6 #AtomWette
+  121  db PETENG
+  122  db Klacl
+  123  db Klack
+  124  db KlackKlack
+  125  db https://xn--allestrungen-9ib.de/stoerung/yahoo-mail/
+  126  db https://www.kaufland.de/gepr%C3%BCft/
+  127  db 404 https://www.kaufland.de/gepr%C3%BCft/
+  128  db https://filiale.kaufland.de/service/filiale.html#tuev
+  129  db KlingelBell
+  130  db
+  131  db shutting down
+  132  db shutting down frontier labs
+  133  db
+  134  db Von
+  135  db VonDer
+  136  db VonDerWellen
+  137  db https://www.imdb.com/name/nm2694570/
+  138  db https://www.imdb.com/de/title/tt8773586/?ref_=nm_ov_bio_lk
+  139  db https://www.imdb.com/de/title/tt8773586/
+  140  db https://www.imdb.com/de/title/tt8773586
+  141  db https://www.imdb.com/de/title/tt8773586 Lovers
+  142  db https://www.imdb.com/de/title/tt8773586 LoversFilm
+  143  db https://www.imdb.com/name/nm2694570/
+  144  history
+  145  db https://de.wikipedia.org/wiki/Bj%C3%B6rn_von_der_Wellen
+  146  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  147  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  148  db
+  149  db https://m.youtube.com/watch?v=aeRC2gOMDyo ... pp=ugUHEgVkZS1ERQ%3D%3D
+  150  db https://m.youtube.com/watch?v=aeRC2gOMDyo
+  151  db https://m.youtube.com/watch?v=aeRC2gOMDyo BEART
+  152  db https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+  153  cat dd1525.txt
+  154  db
+  155  db Krank
+  156  db KrankBis
+  157  db KrankBisEnde
+  158  db KrankBisEndeMerz
+  159  db https://social.tchncs.de/@Rudolf_Muehland@ruhr.social/117841061409728724
+  160  db https://social.tchncs.de/@Rudolf_Muehland@ruhr.social/117841061409728724 KrankBisEndeMerz
+  161  db Une
+  162  db UneFemme
+  163  db UneFemmeFilm
+  164  db UneFemmeFilm BEART
+  165  db Brueste
+  166  db BruesteDer
+  167  db BruesteDerBeart
+  168  db ALBAN
+  169  db
+  170  db Le
+  171  db LeAl
+  172  db LUH
+  173  db LUHMANN
+  174  db LU8HMANN
+  175  db lU8HMANN
+  176  db lU8HMANn
+  177  db lU8HMAnn
+  178  db lU8HMann
+  179  db lU8Hmann
+  180  db lU8hmann
+  181  db https://www.wetteronline.de/
+  182  db https://www.sat24.com/de-de
+  183  db first princilpes
+  184  db first principes
+  185  db first principles
+  186  db InriExit first principles
+  187  db InriExit- forward to first principles
+  188  db https://m.youtube.com/watch?v=QVcSBHhcFbg ... pp=iggCQAE%3D
+  189  db https://m.youtube.com/watch?v=QVcSBHhcFbg
+  190  db https://m.youtube.com/watch?v=QVcSBHhcFbg Patel
+  191  db https://m.youtube.com/watch?v=QVcSBHhcFbg PatelBg
+  192  db https://m.youtube.com/watch?v=QVcSBHhcFbg PatelBg2
+  193  db einr
+  194  db eine
+  195  db Eine
+  196  db EineDeutsche
+  197  db EineDeutscheFrau
+  198  db
+  199  db Zaun
+  200  db ZaunGast
+  201  db SemperZaunGast
+  202  db https://www.facebook.com/photo.php?fbid=2306769696874944
+  203  db https://www.facebook.com/photo.php?fbid=2306769696874944 Eine
+  204  db https://www.facebook.com/photo.php?fbid=2306769696874944 EineDeutsche
+  205  db https://www.facebook.com/photo.php?fbid=2306769696874944 EineDeutscheFrau
+  206  db https://gaganielsen.com/
+  207  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  208  db GIO
+  209  db sn c4c9952495583f9aab6f8f8e96fed11516c6fb5896df73f96d171413e6c29f1c 1de dd1522.txt
+  210  db sn 33509d4bbdafe4cda505fdb7bb4b1bde9f1e088c486b444268a9513ffd94d062 1050 dd1523.txt
+  211  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  212  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  213  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  214  db sn 33509d4bbdafe4cda505fdb7bb4b1bde9f1e088c486b444268a9513ffd94d062 1050 dd1523.txt
+  215  db sn c4c9952495583f9aab6f8f8e96fed11516c6fb5896df73f96d171413e6c29f1c 1de dd1522.txt
+  216  db https://www.facebook.com/share/r/16WFwQ9Aw9m/
+  217  db https://www.facebook.com/share/r/16WFwQ9Aw9m
+  218  db https://www.facebook.com/share/r/16WFwQ9Aw9m RATLOG
+  219  db dieser eine feiertagswunsch zu viel
+  220  db Inri
+  221  db InriExit
+  222  db https://www.facebook.com/share/v/1AHjWjJJJX/
+  223  db https://www.facebook.com/share/v/1AHjWjJJJX
+  224  db https://de.wikipedia.org/wiki/Deep_Impact_%28Film%29
+  225  db https://de.wikipedia.org/wiki/Deep_Impact
+  226  db https://de.wikipedia.org/wiki/Deep_Impact_%28Pferd%29
+  227  db
+  228  db PLITVICE
+  229  db PLITVICE?
+  230  db dbcheck
+  231  db check
+  232  db check and suggest a good prompt
+  233  db https://github.com/wasserfuhr/1
+  234  db https://github.com/wasserfuhr
+  235  db rawa
+  236  db
+  237  db Tines
+  238  db TinesTochter
+  239  grep ssh dd*
+  240  ssh m1@5.230.78.121 -o ServerAliveInterval=8
+  241  db https://mastodon.social/@343max/with_replies
+  242  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  243  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  244  db TinesTochter
+  245  db
+  246  db :1058
+  247  db ah 1526e
+  248  db l STRK
+  249  db KNOFLACHER
+  250  db
+  251  db Auto
+  252  db AutoHass
+  253  db https://www.siggibecker.de/noj923yeah/
+  254  db https://de.wikipedia.org/wiki/Metamizol-Natrium
+  255  db https://de.wikipedia.org/wiki/Metamizol-Natrium Novalgin
+  256  history
+  257  history|grep /dd
+  258  db history .. grep /dd
+  259  grep /dd hi*
+  260  db grep /dd hi..
+  261  db Ina
+  262  db InaVon
+  263  db hisBoneAd1510.txu:  371  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+  264  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1512.txt
+  265  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+  266  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+  267  db https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+  268  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1520.txt
+  269  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151e.txt
+  270  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151e.txt
+  271  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151f.txt
+  272  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd151f.txt
+  273  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1522.txt
+  274  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1522.txt
+  275  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1521.txt
+  276  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1521.txt
+  277  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1523.txt
+  278  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1523.txt
+  279  db monotheistic
+  280  db ruins of monotheistic 
+  281  db :1614
+  282  db ah 15272
+  283  db l STRK
+  284  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  285  db ARNE
+  286  db sn 33509d4bbdafe4cda505fdb7bb4b1bde9f1e088c486b444268a9513ffd94d062 1050 dd1523.txt
+  287  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  288  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  289  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  290  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  291  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  292  db sn 33509d4bbdafe4cda505fdb7bb4b1bde9f1e088c486b444268a9513ffd94d062 1050 dd1523.txt
+  293  db https://en.wikipedia.org/wiki/UnionPay
+  294  db https://m.unionpayintl.com/en/servicesProducts/MobilePayment/MobileQuickPass/
+  295  db danach wieder berlin muss
+  296  db morgen montag oder dienstsg
+  297  db morgen montag oder dienstag
+  298  db morgen montag oder dienstag je ab 16h
+  299  db super- passt morgen montag oder dienstag je ab 16h?
+  300  db super- passt morgen ode montag oder dienstag je ab 16h?
+  301  db super- passt morgen oder montag oder dienstag je ab 16h?
+  302  db disable messages on linkedin
+  303  db https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html
+  304  db https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile ... v=2
+  305  db https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile
+  306  curl https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile|wc
+  307  db curl https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile .. wc
+  308  db    6861   32419 1333708
+  309  curl https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile|sm
+  310  #   6861   32419 1333708
+  311  db cd22103da02262a1d7d0bfe96c499f5fe3b06219e2905eba3504af5e90fce9dd
+  312  db grep ssh dd..
+  313  db
+  314  db keine
+  315  db keine festen
+  316  db keine festen regeln
+  317  db https://singularity-index.org/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR8HdvPqc_XjcAcC40ccBS9GwZ5QbDtrbuiHSj0AUuUrWTAyxbnZX2BYBOOpaA_aem_FKBjNeblpBSTu5rs-we5ww
+  318  db https://singularity-index.org/
+  319  db https://x.com/willdepue/status/2072798659100684699
+  320  db https://x.com/macrogrants
+  321  db https://x.com/willdepue
+  322  db https://x.com/willdepue/status/2072798659100684699
+  323  db https://www.willdepue.net/
+  324  db https://www.facebook.com/ThomasKnuewer/
+  325  curl https://www.bundesrat.de/SharedDocs/downloads/DE/plenarprotokolle/2026/Plenarprotokoll-1071.pdf?__blob=publicationFile|sm
+  326  db 7e2b7ff299ced311bdf18bc54c4b33197aea0281e9cc291f36141385c2a0e054  br1070.pdf
+  327  db sm 213232fb6a47cf6e5593533f54f38e8172cbf7675f4fab5682bed1964c838fd3  br1071.pdf
+  328  db sm 213232fb6a47cf6e5593533f54f38e8172cbf7675f4fab5682bed1964c838fd3  br1071.pdf
+  329  db sm 7e2b7ff299ced311bdf18bc54c4b33197aea0281e9cc291f36141385c2a0e054  br1070.pdf
+  330  db
+  331  db Deutsch
+  332  db DeutschLand
+  333  db DeutschLandHash
+  334  db https://nerdsfm.de/p/33/
+  335  db https://nerdsfm.de/
+  336  db https://mastodon.social/@343max/117853289658948440
+  337  db https://mastodon.social/@343max/with_replies
+  338  db https://www.deutschlandradio.de/studio9-der-tag-mit-live-aus-dem-humboldt-forum-100.html
+  339  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1525.txt
+  340  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1525.txt
+  341  db
+  342  db gelten
+  343  db geltens
+  344  db gelten
+  345  db es gelten
+  346  db es gelten bedingungen
+  347  db https://m.youtube.com/watch?v=qic8fde-oww
+  348  db https://m.youtube.com/watch?v=qic8fde-oww Will
+  349  db https://m.youtube.com/watch?v=qic8fde-oww WillLucke
+  350  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  351  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  352  db https://www.tagesschau.de/wetter/regenradar-deutschland
+  353  db https://will-media.de/
+  354  db https://x.com/home
+  355  db ok
+  356  db ok- wo genau?
+  357  ab ALPOGE
+  358  db ab ALPOGE
+  359  db ALPOGE
+  360  db LEPORE
+  361  db DaWiLe
+  362  db UCKRO
+  363  db u ElsterWerda
+  364  db Oksana
+  365  db OksanaRucker
+  366  db HaSe OksanaRucker
+  367  db ok
+  368  db ok spaltrholz9
+  369  db ok spalteholz9
+  370  db ok spalteholz9 17h
+  371  db
+  372  db Gaube
+  373  db GaubeLast
+  374  db BALDERSON
+  375  cat dd1528.txt
+  376  db cat dd1528.txt
+  377  db DeutschLandHash
+  378  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  379  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  380  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  381  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  382  db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+  383  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  384  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  385  db sn ce2220583d1fab621e4a88b8072808f9d50dcc4ca4d20309ea9d1e2f19155676 e95 dd1524.txt
+  386  cat dd1527.txt
+  387  db cat dd1527.txt
+  388  db kanns sein dass wir und
+  389  db kanns sein dass wir uns
+  390  db kanns sein dass wir uns von GloFo kenne?
+  391  db kanns sein dass wir uns von GloFo kennen?
+  392  db kanns sein dass wir uns von GloFo kennen? war da mal freelancer
+  393  db hat alles geklsppt- ps- kanns sein dass wir uns von GloFo kennen? war da mal freelancer
+  394  db hat alles geklappt- ps- kanns sein dass wir uns von GloFo kennen? war da mal freelancer
+  395  db danke- hat alles geklappt- ps- kanns sein dass wir uns von GloFo kennen? war da mal freelancer
+  396  db danke- hat alles geklappt- ps- kanns sein dass wir uns nicj von GloFo kennen? war da mal freelancer
+  397  db danke- hat alles geklappt- ps- kanns sein dass wir uns nich von GloFo kennen? war da mal freelancer
+  398  db https://www.linkedin.com/in/manja-sch%C3%B6ne-827b6412a?originalSubdomain=de
+  399  db https://www.linkedin.com/in/manja-sch%C3%B6ne-827b6412a
+  400  db https://en.wikipedia.org/wiki/Vice_president#In_business
+  401  db WAND
+  402  db Ball
+  403  db BallWand
+  404  history
+  405  491
+  406  db 491
+  407  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1525.txt
+  408  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1525.txt
+  409  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1526.txt
+  410  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1526.txt
+  411  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1527.txt
+  412  db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1527.txt
+  413  curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1527.txt
+  414  db BALD
+  415  db Bald
+  416  db BaldWand
+  417  db ZABELTITZ
+  418  db https://en.wikipedia.org/wiki/Vice_president#In_business
+  419  db https://en.wikipedia.org/wiki/EVP
+  420  db https://www.linkedin.com/in/thomas-morgenstern-036a025b?trk=view-recommendation ... originalSubdomain=ch
+  421  db https://www.linkedin.com/in/thomas-morgenstern-036a025b
+  422  db https://www.linkedin.com/in/nicholasbalderson?trk=recent-searches
+  423  db https://www.linkedin.com/in/nicholasbalderson
+  424  db https://www.linkedin.com/in/manja-sch%C3%B6ne-827b6412a?originalSubdomain=de
+  425  db https://www.linkedin.com/in/manja-sch%C3%B6ne-827b6412a
+  426  db
+  427  db Frauen
+  428  db FrauenHsin
+  429  db FrauenHain
+  430  db GWLSINH
+  431  db GWLSING
+  432  db GELSING
+  433  db yELSING
+  434  db HELSING
+  435  db
+  436  db Von
+  437  db VonBall
+  438  db VonBallZu
+  439  db VonBallZuBall
+  440  db
+  441  db Bald
+  442  db BaldWand
+  443  db WAND
+  444  db
+  445  db Wand
+  446  db WandBr
+  447  db DieWabd?
+  448  db DieWand?
+  449  db
+  450  db wienennenwirs
+  451  db BaldSl7
+  452  db wienennenwirs?
+  453  db BaldSl7?
+  454  db grep StadtDresdeb
+  455  db grep StadtDresden
+  456  db grep StadtDresden AdXxx.txt
+  457  grep StadtDresden AdXxx.txt
+  458  db atcc1eeb5 ab ich wette 256 euro dass JohannKoenitz in 4 jahren oberbuergermeister der StadtDresden ist #ObwDd
+  459  grep StadtDresden AdXxx.txt
+  460  grep StadtDresden ?d*.txt
+  461  db grep StadtDresden ?d .. .txt
+  462  db
+  463  db Manfred
+  464  db ManfredLuetz
+  465  db ManfredLuetz?
+  466  db
+  467  db Pizza
+  468  db PizzaLady
+  469  db ManjaSchoene
+  470  db scheint mit
+  471  db NicBalderson
+  472  db liiiert
+  473  db liiert
+  474  db zu sein
+  475  db https://m.youtube.com/watch?v=RJzUPJgJ6Tw
+  476  db https://m.youtube.com/watch?v=RJzUPJgJ6Tw Lutz
+  477  db https://m.youtube.com/watch?v=RJzUPJgJ6Tw Luetz
+  478  db https://m.youtube.com/watch?v=RJzUPJgJ6Tw LuetzGysi
+  479  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  480  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  481  db atcc1eeb5 ab ich wette 256 euro dass JohannKoenitz in 4 jahren oberbuergermeister der StadtDresden ist #ObwDd
+  482  db danke- hat alles geklappt- ps- kanns sein dass wir uns nich von GloFo kennen? war da mal freelancer
+  483  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  484  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  485  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  486  db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+  487  db sn f7eb364ded3d810d63322b65e8062b2ccdf71339f595f6ef0a43c436da058a84 11e5 dd1528.txt
+  488  db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+  489  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  490  db sn 47a3e9aa08c893b60c1b53637b137d91345191b1e63a201845c4279897f69842 d6c dd1525.txt
+  491  db https://www.odeg.de/fileadmin/Fahrplaene_2027/ODEG_26_StrFPl_RE8_RB10_RB18_Web_13-12-26_bis_07-03-27_bf.pdf
+  492  db MATRO
+  493  db KAGERER
+  494  db https://www.linkedin.com/in/jensbemme/
+  495  db
+  496  db Sonia
+  497  db SoniaSunny
+  498  db SCHOTTER
+  499  db PERLE
+  500  db https://smartcity.dresden.de/
+  501  export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  502  db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+  503  db MichaelBreidung
+  504  db HaGr MichaelBreidung
+  505  db https://smartcity.dresden.de/service/impressum
+  506  db https://www.zukunftskongress.de/de/node/12015
+  507  db https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html
+  508  db
+  509  db was
+  510  db wassoll
+  511  db was
+  512  db wassoll
+  513  db wassollichh
+  514  db wassollich
+  515  db
+  516  db was
+  517  db wassoll
+  518  db wassollich
+  519  db wassollichtun
+  520  db wassollichtun?
+  521  db
+  522  sm d*|while read a;do a=($a);b=${a[1]};b=`ls -l $b`;b=($b);echo db sn ${a[0]} `printf %x ${b[4]}` ${a[1]};done
+  523  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  524  db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+  525  db sn f7eb364ded3d810d63322b65e8062b2ccdf71339f595f6ef0a43c436da058a84 11e5 dd1528.txt
+  526  db sn f7e0fc5509f224c1acf8d3ca17da33b80c534897e122c8ab9f1eaad348b68d1c 66c dd1529.txt
+  527  db sn f7eb364ded3d810d63322b65e8062b2ccdf71339f595f6ef0a43c436da058a84 11e5 dd1528.txt
+  528  db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+  529  db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+  530  db PILLNITZ
+  531  db BREIDUNG
+  532  db ASKEMOS
+  533  db WUT
+  534  db wassollichtun
+  535  db wsit
+  536  db
+  537  db Bon
+  538  db BonWut
+  539  db BonWut178
+  540  db
+  541  db BsldWand
+  542  db BaldWand
+  543  db AugustusMarkt
+  544  db
+  545  db Phi
+  546  db PhiHi
+  547  db FastPhiHi
+  548  db HTa FastPhiHi
+  549  db HsTa FastPhiHi
+  550  db HaTa FastPhiHi
+  551  db AugustusMarkt
+  552  db SuperJohn
+  553  db https://en.wikipedia.org/wiki/Standard-gauge_railway
+  554  db MOPLS
+  555  db MOPLA
+  556  db DEPENDENCY
+  557  db Dependeny
+  558  db Dependency
+  559  db DependencyHell
+  560  db 57005
+  561  db Social 57005
+  562  db SocialCard 57005
+  563  db https://de.wikipedia.org/wiki/Havel
+  564  db https://dblp.org/pid/92/1973.html
+  565  db https://dblp.org/pid/33/2520.html
+  566  db eigen
+  567  db eigenbetrieb
+  568  db
+  569  db Rotter
+  570  db RotterDung
+  571  db https://de.wikipedia.org/wiki/Georg_Christian_Beussel
+  572  db https://de.wikipedia.org/wiki/Vorwerk_Wedding
+  573  db Ila
+  574  db IlaTrans
+  575  db IlaTrans md0517
+  576  db IlaTrans md0517 md0919
+  577  db https://de.wikipedia.org/wiki/Internationale_Luft-_und_Raumfahrtausstellung_Berlin
+  578  db https://de.wikipedia.org/wiki/InnoTrans
+  579  db Muhr
+  580  db MuhrZug
+  581  db https://de.wikipedia.org/wiki/Cebit
+  582  db https://de.wikipedia.org/wiki/Drupa
+  583  db https://de.wikipedia.org/wiki/IdeenExpo
+  584  db https://de.wikipedia.org/wiki/Hannover-Messe
+  585  db https://www.deutschlandradio.de/studio9-der-tag-mit-live-aus-dem-humboldt-forum-100.html
+  586  db https://web.archive.org/web/20071202185015if_/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/Zeta.pdf
+  587  db https://web.archive.org/web/20071202185015/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/Zeta.pdf
+  588  db https://web.archive.org/web/20090617072303/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/
+  589  db http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/
+  590  db https://de.wikipedia.org/wiki/%C3%9Cber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse
+  591  db https://www.claymath.org/wp-content/uploads/2023/04/riemann1859.pdf
+  592  db https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf?utm_source=en.wikipedia.org ... utm_campaign=index utm_content=original
+  593  db https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+  594  curl https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf|wc
+  595  db curl https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf .. wc
+  596  db 2266384
+  597  curl https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf|sm
+  598  db 69d208030cb1544c69c5c4c8818e7fa3cffe0f35ee78a354a2b2e0769a22e990
+  599  db /wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+  600  db /c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+  601  db /Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+  602  db Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+  603  db BUDDE
+  604  cat dd152a.txt
+  605  db cat dd152a.txt
+  606  history
+  607  db 606 history
+  608  ls
+  609  db hisBoneAd1520.txu
+  610  db hisBoneAd1528.txu
+  611  sm hisBoneAd1528.txu
+  612  history>>hisBoneAd1528.txu
