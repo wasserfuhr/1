@@ -1,0 +1,68 @@
+at152b00c5 db https://www.math.berlin/veranstaltungen/bmg-quartalsvortrag-2016-q2.html
+at152b02cb db
+at152b02d0 db 22
+at152b02d3 db 2266
+at152b02d7 db 2266384
+at152b03f2 db cat dd152a.txt
+at152b03f8 db at152a6909 db https://de.wikipedia.org/wiki/%C3%9Cber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse
+at152b0434 db https://de.wikipedia.org/wiki/Datei:Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152b044c db https://de.wikipedia.org/wiki/%C3%9Cber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse
+at152b04c0 db https://bibliothek.bbaw.de/digitalisierte-sammlungen/akademieschriften/ansicht-akademieschriften?tx_bbaw_academicpublicationshow%5Baction%5D=show ...
+at152b09f7 db https://en.wikipedia.org/wiki/Friedrich_Nietzsche
+at152b09fe db https://en.wikipedia.org/wiki/Friedrich_Nietzsche md0825
+at152b0cf6 db namo
+at152b0cf9 db namto
+at152b0cfc db namtor
+at152b0d00 db namtor.de
+at152b0d19 db ab ping namtor.de
+at152b0d1e db ping namtor.de
+at152b0d22 db 91.195.241.232:
+at152b0d24 db 91.195.241.232
+at152b0d6b db https://namtor.eu/de/ueber-uns/
+at152b0da0 db https://en.wikipedia.org/wiki/Friedrich_Nietzsche
+at152b0db7 db https://www.biodiversitylibrary.org/item/41575#page/695/mode/1up
+at152b0fbf db https://en.wikipedia.org/wiki/Robert_Bunsen
+at152b12c8 db https://smokingrobot.beehiiv.com/p/sam-altman-eliezer-yudkowski-grimes
+at152b141e db https://x.com/sama/status/1628974165335379973
+at152b14fb db SENTHIL
+at152b1504 db First
+at152b150b db FirstFollow
+at152b150f db FirstFollower
+at152b1513 db First
+at152b151a db FirstPupil
+at152b1522 db SENTHIL
+at152b3706 db https://de.wikipedia.org/wiki/Markus_Richter
+at152b3731 db https://de.wikipedia.org/wiki/Markus_Reichel
+at152b3734 db
+at152b373f db Dung
+at152b3743 db DungDarm
+at152b3755 db https://de.wikipedia.org/wiki/Reichel
+at152b376a db https://de.wikipedia.org/wiki/Bundesministerium_f%C3%BCr_Digitales_und_Staatsmodernisierung
+at152b3780 db https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/droht-ein-fehlstart
+at152b5f6d db https://m.youtube.com/watch?v=yw4WXdrT6Hw
+at152b8777 db https://www.facebook.com/share/v/1D9Mb2Q617/
+at152b877c db https://www.facebook.com/share/v/1D9Mb2Q617
+at152b9aa3 db
+at152b9abc db cat dd152b.txt
+at152b9aea db sn 5bd2ad8c8bbba4b22c49b74958bf3ecc3ce0826f311723e5c3078c55b175a415 18cb dd152a.txt
+at152b9aee db sn f7e0fc5509f224c1acf8d3ca17da33b80c534897e122c8ab9f1eaad348b68d1c 66c dd1529.txt
+at152b9af3 db sn f7eb364ded3d810d63322b65e8062b2ccdf71339f595f6ef0a43c436da058a84 11e5 dd1528.txt
+at152b9af8 db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+at152bfccf db export at0=0x5608aa2b;alias db=./db;alias sm=sha256sum
+at152bfcd8 db VERSTAERKER
+at152bfd00 db ls A..
+at152bfd09 db ls ..Aw..
+at152bfd10 db SnFogAw150.txt
+at152bfd23 db sm 61dc6b3df5310e852696e83cc87ba99eacae4852baf3717eace0f4be6522d021 SnFogAw150.txt
+at152bfd5b db 204
+at152bfd71 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1527.txt
+at152bfd76 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd1529.txt
+at152bfdd4 db curl https://raw.githubusercontent.com/wasserfuhr/1/refs/heads/main/dd152a.txt
+at152bfdf4 db Askemos
+at152bfdfa db AskemosBudde
+at152bfdfe db AskemosBuddeVer
+at152bfe04 db AskemosBuddeVerStaerker
+at152bfe07 db
+at152bfe0b db Vier
+at152bfe0f db VierEck
+at152bfe13 db VierEckApo
