@@ -1,0 +1,131 @@
+at152a012b db
+at152a012f db was
+at152a0134
+at152a0136 db was
+at152a0138 db wassoll
+at152a013c
+at152a013e db wassollichh
+at152a0141 db wassollich
+at152a0148
+at152a014a
+at152a015d db
+at152a0162 db was
+at152a0167 db wassoll
+at152a016f db wassollich
+at152a0175 db wassollichtun
+at152a017e db wassollichtun?
+at152a0182 db
+at152a01b7 db sn f7e0fc5509f224c1acf8d3ca17da33b80c534897e122c8ab9f1eaad348b68d1c 66c dd1529.txt
+at152a01bb db sn f7eb364ded3d810d63322b65e8062b2ccdf71339f595f6ef0a43c436da058a84 11e5 dd1528.txt
+at152a01c0 db sn c9c997f626d545885e27fe569f9c4347a668e6542cbc44a2b83ccc197fc830a8 d63 dd1527.txt
+at152a01c4 db sn aa834708ea051da71c7c450925f1faebc4311e199e1ece8fce26904046d7922e ad1 dd1526.txt
+at152a01d2 db PILLNITZ
+at152a01da db BREIDUNG
+at152a01e2 db ASKEMOS
+at152a01ec db WUT
+at152a01f5 db wassollichtun
+at152a01fb db wsit
+at152a025f db
+at152a0263 db Bon
+at152a0267 db BonWut
+at152a026b db BonWut178
+at152a02cc db
+at152a02d5
+at152a02d9 db BsldWand
+at152a02e1 db BaldWand
+at152a02ea db AugustusMarkt
+at152a0354 db
+at152a0359 db Phi
+at152a035c db PhiHi
+at152a0363 db FastPhiHi
+at152a036b db HTa FastPhiHi
+at152a0370
+at152a0372 db HsTa FastPhiHi
+at152a0377 db HaTa FastPhiHi
+at152a037c db AugustusMarkt
+at152a0388 db SuperJohn
+at152a052d db https://en.wikipedia.org/wiki/Standard-gauge_railway
+at152a06e6 db MOPLS
+at152a06e9 db MOPLA
+at152a079d db DEPENDENCY
+at152a07a4 db Dependeny
+at152a07a6 db Dependency
+at152a07ab db DependencyHell
+at152a0933 db 57005
+at152a093c db Social 57005
+at152a0943 db SocialCard 57005
+at152a11bf db https://de.wikipedia.org/wiki/Havel
+at152a1226 db https://dblp.org/pid/92/1973.html
+at152a1270 db https://dblp.org/pid/33/2520.html
+at152a152c db eigen
+at152a1530 db eigenbetrieb
+at152a307e db
+at152a3085 db Rotter
+at152a3089 db RotterDung
+at152a3174 db https://de.wikipedia.org/wiki/Georg_Christian_Beussel
+at152a31f9 db https://de.wikipedia.org/wiki/Vorwerk_Wedding
+at152a3537 db Ila
+at152a353d db IlaTrans
+at152a354b db IlaTrans md0517
+at152a3577 db IlaTrans md0517 md0919
+at152a35d1 db https://de.wikipedia.org/wiki/Internationale_Luft-_und_Raumfahrtausstellung_Berlin
+at152a35e5 db https://de.wikipedia.org/wiki/InnoTrans
+at152a35ea db Muhr
+at152a35f1 db MuhrZug
+at152a3696 db https://de.wikipedia.org/wiki/Cebit
+at152a36cd db https://de.wikipedia.org/wiki/Drupa
+at152a3706 db https://de.wikipedia.org/wiki/IdeenExpo
+at152a3757 db https://de.wikipedia.org/wiki/Hannover-Messe
+at152a66cb db https://www.deutschlandradio.de/studio9-der-tag-mit-live-aus-dem-humboldt-forum-100.html
+at152a6786 db https://web.archive.org/web/20071202185015if_/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/Zeta.pdf
+at152a6796 db https://web.archive.org/web/20071202185015/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/Zeta.pdf
+at152a67b5 db https://web.archive.org/web/20090617072303/http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/
+at152a6812 db http://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/
+at152a6909 db https://de.wikipedia.org/wiki/%C3%9Cber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse
+at152a6991 db https://www.claymath.org/wp-content/uploads/2023/04/riemann1859.pdf
+at152a6a11 db https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf?utm_source=en.wikipedia.org ... utm_campaign=index utm_content=original
+at152a6a23 db https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152a7288 db curl https://upload.wikimedia.org/wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf .. wc
+at152a728f db 2266384
+at152a72c8 db 69d208030cb1544c69c5c4c8818e7fa3cffe0f35ee78a354a2b2e0769a22e990
+at152a731c db /wikipedia/commons/c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152a7325 db /c/cb/Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152a7336 db /Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152a733b db Ueber_die_Anzahl_der_Primzahlen_unter_einer_gegebenen_Gr%C3%B6sse.pdf
+at152ad1c4 db BUDDE
+at152ad1e2 db cat dd152a.txt
+at152adbc2 db 606 history
+at152adbcf db hisBoneAd1520.txu
+at152adbd4 db hisBoneAd1528.txu
+at152adc0e db sn 5a5b2a6472b498e03d44db17d674a0c1f748f6a5544fe215806f669d21e1c43d dfee hisNoezAh14dec.txu
+at152adc12 db sn 600a8ee1ee16e523dc0067efc4037b7c2e65b0186e16f4e7db0230cf896e4430 9e6 hisGiselaAd1424.txu
+at152adc18 db sn 0a5f584d6cfbacc13244e14e5a49f7379fb80e6149100227efc0e0ef6245bcac 5aaf hisBoneAd1528.txu
+at152adc1c db sn 5acec3f1e09e20dffd44cdb127fc1b754601d884c191522319e551a356b06793 61ce hisBoneAd1520.txu
+at152adc22 db sn cb9f5032e1681ac9e0e0cbafd59692cade670eecc489e972c51e492341da529a 54a9 hisBoneAd1518.txu
+at152adc28 db sn ead6e4b137cbe6c4212817a07b9db017326e39cf1cf6be83834ef2ff1ae46950 60ca hisBoneAd1510.txu
+at152adc30 db BaldWand
+at152adc36 db SCHOENE
+at152ae422 db grep fika dd..
+at152ae435 db https://apokalypse-und-filterkaffee.podigee.io/
+at152ae451 db https://apokalypse-und-filterkaffee.podigee.io/2045-grand-theft-groko-crashout-2026-der-politische-jahresruckblick-mit-yasmine-m-barek-cornelius-pollmer-und-markus-feld
+at152ae842 db https://apokalypse-und-filterkaffee.podigee.io/
+at152ae85a db /1
+at152ae866 db /1 ist mein eigenbetrieb
+at152ae8c3 db https://www.wikidata.org/wiki/Special:EntityPage/Q1731
+at152ae8cf db https://en.wikipedia.org/wiki/Dresden
+at152aef1c db LEIBNI5
+at152aef1f db LEIBNIZ
+at152aef23 db LEIBNIZ KANT
+at152aef29 db LEIBNIZ KANT TURING
+at152aef2d db LEIBNIZ KANT TURING PRECHT
+at152aef43 db LEIBNIZ KANT TURING PRECHT MUSIL
+at152af22d db lktpm
+at152af237 db LKTPM
+at152af280 db https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html
+at152af297 db [2026 gab es einige wissenschaftliche Highlights]
+at152af2a3 db TagesSchao [2026 gab es einige wissenschaftliche Highlights]
+at152af2a8 db TagesSchau [2026 gab es einige wissenschaftliche Highlights]
+at152af2b1 db TagesSchau LOL [2026 gab es einige wissenschaftliche Highlights]
+at152af2cf db /wissen/jahresrueckblick-wissenschaft-2026-100.html
+at152af2e1 db TagesSchau LOL [2026 gab es einige wissenschaftliche Highlights] /wissen/jahresrueckblick-wissenschaft-2026-100.html
+at152aff49 db https://de.wikipedia.org/wiki/Preu%C3%9Fische_Akademie_der_Wissenschaften
